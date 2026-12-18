@@ -256,6 +256,17 @@ class WasteRepository(private val context: Context) {
         prefs.edit().putBoolean(KEY_HIGHLIGHT_CALENDAR_CELLS, highlight).apply()
     }
 
+    fun shouldRefreshCache(maxAgeMs: Long): Boolean {
+        if (!cacheFile.exists()) return true
+        return (System.currentTimeMillis() - cacheFile.lastModified()) > maxAgeMs
+    }
+
+    fun shouldRefreshOnStartup(currentData: WasteCalendarData): Boolean {
+        val nextYearPrefix = "${LocalDate.now().year + 1}-"
+        val hasNextYearEvents = currentData.events.any { it.date.startsWith(nextYearPrefix) }
+        return !hasNextYearEvents || shouldRefreshCache(24L * 60 * 60 * 1000)
+    }
+
     // --- Načtení dat (Online -> Lokální cache -> Bundled Assets) ---
     suspend fun loadCalendarData(forceNetwork: Boolean = true): WasteCalendarData = withContext(Dispatchers.IO) {
         if (forceNetwork) {
@@ -279,34 +290,40 @@ class WasteRepository(private val context: Context) {
             }
         }
 
-        if (cacheFile.exists()) {
+        val cachedParsed = if (cacheFile.exists()) {
             try {
                 val cachedText = cacheFile.readText(Charsets.UTF_8)
-                val parsed = gson.fromJson(cachedText, WasteCalendarData::class.java)
-                if (parsed != null && parsed.events.isNotEmpty()) {
-                    return@withContext parsed
-                }
+                gson.fromJson(cachedText, WasteCalendarData::class.java)?.takeIf { it.events.isNotEmpty() }
             } catch (_: Exception) {
+                null
             }
-        }
+        } else null
 
-        try {
+        val assetParsed = try {
             val assetText = context.assets.open("calendar.json").bufferedReader(Charsets.UTF_8).use { it.readText() }
-            val parsed = gson.fromJson(assetText, WasteCalendarData::class.java)
-            if (parsed != null) {
-                return@withContext parsed
-            }
+            gson.fromJson(assetText, WasteCalendarData::class.java)?.takeIf { it.events.isNotEmpty() }
         } catch (_: Exception) {
+            null
         }
 
-        WasteCalendarData()
+        if (cachedParsed != null && assetParsed != null) {
+            return@withContext if (assetParsed.updatedAt > cachedParsed.updatedAt) {
+                assetParsed
+            } else {
+                cachedParsed
+            }
+        }
+
+        cachedParsed ?: assetParsed ?: WasteCalendarData()
     }
 
     // --- Kontrola a odeslání JEDNOHO souhrnného upozornění ---
     suspend fun checkAndSendNotifications() {
         if (!isNotificationsEnabled()) return
 
-        val data = loadCalendarData(forceNetwork = true)
+        // Na pozadí kontrolujeme lokální data; síťovou synchronizaci provádíme jen pokud je cache starší než 7 dní
+        val isCacheStale = shouldRefreshCache(7L * 24 * 60 * 60 * 1000)
+        val data = loadCalendarData(forceNetwork = isCacheStale)
         val allowedTypeIds = getNotifyWasteTypeIds()
         val placeFilters = getNotifyPlaces()
         val now = LocalDateTime.now()

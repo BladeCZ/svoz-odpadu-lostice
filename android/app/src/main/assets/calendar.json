@@ -1,7 +1,7 @@
 {
   "municipality": "Město Loštice",
   "sourceUrl": "https://www.mu-lostice.cz/obcan/komunalni-sluzby/",
-  "updatedAt": "2026-12-18T10:54:09.501643+00:00",
+  "updatedAt": "2026-12-18T13:56:36.777671+00:00",
   "wasteTypes": [
     {
       "id": "7",
@@ -4056,6 +4056,3131 @@
       "shortName": "Sběrný dvůr (Po, St)",
       "description": "Pondělí od 10:00 do 12:00 a od 13:00 do 17:00 hod.\nStředa od 13:00 hod. do 17:00 hod.",
       "note": "Sběrný dvůr\nPondělí 10.00 - 12.00 13.00 - 17.00 (mimo státní svátky)\nStředa zavřeno 13.00 - 17.00 (mimo státní svátky)",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#333333",
+      "isCollection": false
+    },
+    {
+      "id": "0ef8371b6b54",
+      "date": "2027-01-04",
+      "wasteTypeId": "4",
+      "wasteTypeName": "Provozní doba sběrného dvora",
+      "shortName": "Sběrný dvůr (Po, St)",
+      "description": "Pondělí od 10:00 do 12:00 a od 13:00 do 17:00 hod.\nStředa od 13:00 hod. do 17:00 hod.",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#333333",
+      "isCollection": false
+    },
+    {
+      "id": "8375578e7204",
+      "date": "2027-01-06",
+      "wasteTypeId": "2",
+      "wasteTypeName": "Pytlový sběr plastů",
+      "shortName": "Plasty (pytlový sběr)",
+      "description": "Pytlový sběr plastů, plechových obalů a jedlého oleje (vždy první středu v měsíci)",
+      "note": "",
+      "places": [
+        "Loštice"
+      ],
+      "color": "#ffff00",
+      "isCollection": true
+    },
+    {
+      "id": "8708fb489d9f",
+      "date": "2027-01-06",
+      "wasteTypeId": "3",
+      "wasteTypeName": "Sběr potravinářských olejů",
+      "shortName": "Potravinářské oleje",
+      "description": "Potravinářské oleje je možno v uzavřené nádobě postavit k pytlovému sběru odpadů",
+      "note": "",
+      "places": [
+        "Loštice"
+      ],
+      "color": "#ed008c",
+      "isCollection": true
+    },
+    {
+      "id": "0f1c04dca358",
+      "date": "2027-01-06",
+      "wasteTypeId": "4",
+      "wasteTypeName": "Provozní doba sběrného dvora",
+      "shortName": "Sběrný dvůr (Po, St)",
+      "description": "Pondělí od 10:00 do 12:00 a od 13:00 do 17:00 hod.\nStředa od 13:00 hod. do 17:00 hod.",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#333333",
+      "isCollection": false
+    },
+    {
+      "id": "cfdfc430d749",
+      "date": "2027-01-09",
+      "wasteTypeId": "6",
+      "wasteTypeName": "Provozní doba sběrného dvora víkend",
+      "shortName": "Sběrný dvůr (Víkend)",
+      "description": "Sobota od 08:00 do 12:00 hod. (lichý týden)",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#555555",
+      "isCollection": false
+    },
+    {
+      "id": "8900c885760e",
+      "date": "2027-01-11",
+      "wasteTypeId": "4",
+      "wasteTypeName": "Provozní doba sběrného dvora",
+      "shortName": "Sběrný dvůr (Po, St)",
+      "description": "Pondělí od 10:00 do 12:00 a od 13:00 do 17:00 hod.\nStředa od 13:00 hod. do 17:00 hod.",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#333333",
+      "isCollection": false
+    },
+    {
+      "id": "3eaff8dde45e",
+      "date": "2027-01-12",
+      "wasteTypeId": "7",
+      "wasteTypeName": "Svoz směsného komunálního odpadu - 14 denní interval svozu SKO",
+      "shortName": "Komunální odpad (14 dní)",
+      "description": "Svoz směsného komunálního odpadu - 14 denní interval svozu SKO",
+      "note": "",
+      "places": [
+        "Loštice"
+      ],
+      "color": "#00aeef",
+      "isCollection": true
+    },
+    {
+      "id": "8775cf1cf918",
+      "date": "2027-01-12",
+      "wasteTypeId": "12",
+      "wasteTypeName": "Svoz směsného komunálního odpadu - 28 denní interval svozu SKO",
+      "shortName": "Komunální odpad (28 dní)",
+      "description": "Svoz směsného komunálního odpadu - 28 denní interval svozu SKO",
+      "note": "",
+      "places": [
+        "Loštice",
+        "Žádlovice a Vlčice"
+      ],
+      "color": "#fdc68c",
+      "isCollection": true
+    },
+    {
+      "id": "bb22ca0850e9",
+      "date": "2027-01-13",
+      "wasteTypeId": "4",
+      "wasteTypeName": "Provozní doba sběrného dvora",
+      "shortName": "Sběrný dvůr (Po, St)",
+      "description": "Pondělí od 10:00 do 12:00 a od 13:00 do 17:00 hod.\nStředa od 13:00 hod. do 17:00 hod.",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#333333",
+      "isCollection": false
+    },
+    {
+      "id": "c51c0509a453",
+      "date": "2027-01-18",
+      "wasteTypeId": "4",
+      "wasteTypeName": "Provozní doba sběrného dvora",
+      "shortName": "Sběrný dvůr (Po, St)",
+      "description": "Pondělí od 10:00 do 12:00 a od 13:00 do 17:00 hod.\nStředa od 13:00 hod. do 17:00 hod.",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#333333",
+      "isCollection": false
+    },
+    {
+      "id": "80a75853841d",
+      "date": "2027-01-20",
+      "wasteTypeId": "4",
+      "wasteTypeName": "Provozní doba sběrného dvora",
+      "shortName": "Sběrný dvůr (Po, St)",
+      "description": "Pondělí od 10:00 do 12:00 a od 13:00 do 17:00 hod.\nStředa od 13:00 hod. do 17:00 hod.",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#333333",
+      "isCollection": false
+    },
+    {
+      "id": "579da8a7112e",
+      "date": "2027-01-23",
+      "wasteTypeId": "6",
+      "wasteTypeName": "Provozní doba sběrného dvora víkend",
+      "shortName": "Sběrný dvůr (Víkend)",
+      "description": "Sobota od 08:00 do 12:00 hod. (lichý týden)",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#555555",
+      "isCollection": false
+    },
+    {
+      "id": "94f28453056f",
+      "date": "2027-01-25",
+      "wasteTypeId": "4",
+      "wasteTypeName": "Provozní doba sběrného dvora",
+      "shortName": "Sběrný dvůr (Po, St)",
+      "description": "Pondělí od 10:00 do 12:00 a od 13:00 do 17:00 hod.\nStředa od 13:00 hod. do 17:00 hod.",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#333333",
+      "isCollection": false
+    },
+    {
+      "id": "ab31c671e4a7",
+      "date": "2027-01-26",
+      "wasteTypeId": "7",
+      "wasteTypeName": "Svoz směsného komunálního odpadu - 14 denní interval svozu SKO",
+      "shortName": "Komunální odpad (14 dní)",
+      "description": "Svoz směsného komunálního odpadu - 14 denní interval svozu SKO",
+      "note": "",
+      "places": [
+        "Loštice"
+      ],
+      "color": "#00aeef",
+      "isCollection": true
+    },
+    {
+      "id": "ba22aa779440",
+      "date": "2027-01-27",
+      "wasteTypeId": "10",
+      "wasteTypeName": "Svoz bioodpadu interval 14 dnů",
+      "shortName": "Bioodpad (14 dní)",
+      "description": "Svoz bioodpadu interval 14 dnů",
+      "note": "",
+      "places": [
+        "Loštice",
+        "Žádlovice a Vlčice"
+      ],
+      "color": "#ff0000",
+      "isCollection": true
+    },
+    {
+      "id": "58fee144bbe8",
+      "date": "2027-01-27",
+      "wasteTypeId": "11",
+      "wasteTypeName": "Svoz bioodpadu interval 28 dnů",
+      "shortName": "Bioodpad (28 dní)",
+      "description": "Svoz bioodpadu interval 28 dnů",
+      "note": "",
+      "places": [
+        "Loštice",
+        "Žádlovice a Vlčice"
+      ],
+      "color": "#37b44a",
+      "isCollection": true
+    },
+    {
+      "id": "120dcdbc4507",
+      "date": "2027-01-27",
+      "wasteTypeId": "4",
+      "wasteTypeName": "Provozní doba sběrného dvora",
+      "shortName": "Sběrný dvůr (Po, St)",
+      "description": "Pondělí od 10:00 do 12:00 a od 13:00 do 17:00 hod.\nStředa od 13:00 hod. do 17:00 hod.",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#333333",
+      "isCollection": false
+    },
+    {
+      "id": "b33dda3a1ac9",
+      "date": "2027-02-01",
+      "wasteTypeId": "4",
+      "wasteTypeName": "Provozní doba sběrného dvora",
+      "shortName": "Sběrný dvůr (Po, St)",
+      "description": "Pondělí od 10:00 do 12:00 a od 13:00 do 17:00 hod.\nStředa od 13:00 hod. do 17:00 hod.",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#333333",
+      "isCollection": false
+    },
+    {
+      "id": "287bbebe71a4",
+      "date": "2027-02-03",
+      "wasteTypeId": "2",
+      "wasteTypeName": "Pytlový sběr plastů",
+      "shortName": "Plasty (pytlový sběr)",
+      "description": "Pytlový sběr plastů, plechových obalů a jedlého oleje (vždy první středu v měsíci)",
+      "note": "",
+      "places": [
+        "Loštice"
+      ],
+      "color": "#ffff00",
+      "isCollection": true
+    },
+    {
+      "id": "deeb62713941",
+      "date": "2027-02-03",
+      "wasteTypeId": "3",
+      "wasteTypeName": "Sběr potravinářských olejů",
+      "shortName": "Potravinářské oleje",
+      "description": "Potravinářské oleje je možno v uzavřené nádobě postavit k pytlovému sběru odpadů",
+      "note": "",
+      "places": [
+        "Loštice"
+      ],
+      "color": "#ed008c",
+      "isCollection": true
+    },
+    {
+      "id": "3857773907ba",
+      "date": "2027-02-03",
+      "wasteTypeId": "4",
+      "wasteTypeName": "Provozní doba sběrného dvora",
+      "shortName": "Sběrný dvůr (Po, St)",
+      "description": "Pondělí od 10:00 do 12:00 a od 13:00 do 17:00 hod.\nStředa od 13:00 hod. do 17:00 hod.",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#333333",
+      "isCollection": false
+    },
+    {
+      "id": "ce92e88a677d",
+      "date": "2027-02-06",
+      "wasteTypeId": "6",
+      "wasteTypeName": "Provozní doba sběrného dvora víkend",
+      "shortName": "Sběrný dvůr (Víkend)",
+      "description": "Sobota od 08:00 do 12:00 hod. (lichý týden)",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#555555",
+      "isCollection": false
+    },
+    {
+      "id": "43a79ab82cd4",
+      "date": "2027-02-08",
+      "wasteTypeId": "4",
+      "wasteTypeName": "Provozní doba sběrného dvora",
+      "shortName": "Sběrný dvůr (Po, St)",
+      "description": "Pondělí od 10:00 do 12:00 a od 13:00 do 17:00 hod.\nStředa od 13:00 hod. do 17:00 hod.",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#333333",
+      "isCollection": false
+    },
+    {
+      "id": "de35c93d227e",
+      "date": "2027-02-09",
+      "wasteTypeId": "7",
+      "wasteTypeName": "Svoz směsného komunálního odpadu - 14 denní interval svozu SKO",
+      "shortName": "Komunální odpad (14 dní)",
+      "description": "Svoz směsného komunálního odpadu - 14 denní interval svozu SKO",
+      "note": "",
+      "places": [
+        "Loštice"
+      ],
+      "color": "#00aeef",
+      "isCollection": true
+    },
+    {
+      "id": "06a981260895",
+      "date": "2027-02-09",
+      "wasteTypeId": "12",
+      "wasteTypeName": "Svoz směsného komunálního odpadu - 28 denní interval svozu SKO",
+      "shortName": "Komunální odpad (28 dní)",
+      "description": "Svoz směsného komunálního odpadu - 28 denní interval svozu SKO",
+      "note": "",
+      "places": [
+        "Loštice",
+        "Žádlovice a Vlčice"
+      ],
+      "color": "#fdc68c",
+      "isCollection": true
+    },
+    {
+      "id": "d8dfcda6166b",
+      "date": "2027-02-10",
+      "wasteTypeId": "4",
+      "wasteTypeName": "Provozní doba sběrného dvora",
+      "shortName": "Sběrný dvůr (Po, St)",
+      "description": "Pondělí od 10:00 do 12:00 a od 13:00 do 17:00 hod.\nStředa od 13:00 hod. do 17:00 hod.",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#333333",
+      "isCollection": false
+    },
+    {
+      "id": "cc0726154caf",
+      "date": "2027-02-15",
+      "wasteTypeId": "4",
+      "wasteTypeName": "Provozní doba sběrného dvora",
+      "shortName": "Sběrný dvůr (Po, St)",
+      "description": "Pondělí od 10:00 do 12:00 a od 13:00 do 17:00 hod.\nStředa od 13:00 hod. do 17:00 hod.",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#333333",
+      "isCollection": false
+    },
+    {
+      "id": "2802e1ea62e3",
+      "date": "2027-02-17",
+      "wasteTypeId": "4",
+      "wasteTypeName": "Provozní doba sběrného dvora",
+      "shortName": "Sběrný dvůr (Po, St)",
+      "description": "Pondělí od 10:00 do 12:00 a od 13:00 do 17:00 hod.\nStředa od 13:00 hod. do 17:00 hod.",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#333333",
+      "isCollection": false
+    },
+    {
+      "id": "301c907d4e15",
+      "date": "2027-02-20",
+      "wasteTypeId": "6",
+      "wasteTypeName": "Provozní doba sběrného dvora víkend",
+      "shortName": "Sběrný dvůr (Víkend)",
+      "description": "Sobota od 08:00 do 12:00 hod. (lichý týden)",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#555555",
+      "isCollection": false
+    },
+    {
+      "id": "024a31fbf4ab",
+      "date": "2027-02-22",
+      "wasteTypeId": "4",
+      "wasteTypeName": "Provozní doba sběrného dvora",
+      "shortName": "Sběrný dvůr (Po, St)",
+      "description": "Pondělí od 10:00 do 12:00 a od 13:00 do 17:00 hod.\nStředa od 13:00 hod. do 17:00 hod.",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#333333",
+      "isCollection": false
+    },
+    {
+      "id": "5dba8839081a",
+      "date": "2027-02-23",
+      "wasteTypeId": "7",
+      "wasteTypeName": "Svoz směsného komunálního odpadu - 14 denní interval svozu SKO",
+      "shortName": "Komunální odpad (14 dní)",
+      "description": "Svoz směsného komunálního odpadu - 14 denní interval svozu SKO",
+      "note": "",
+      "places": [
+        "Loštice"
+      ],
+      "color": "#00aeef",
+      "isCollection": true
+    },
+    {
+      "id": "7ea42a11d71b",
+      "date": "2027-02-24",
+      "wasteTypeId": "10",
+      "wasteTypeName": "Svoz bioodpadu interval 14 dnů",
+      "shortName": "Bioodpad (14 dní)",
+      "description": "Svoz bioodpadu interval 14 dnů",
+      "note": "",
+      "places": [
+        "Loštice",
+        "Žádlovice a Vlčice"
+      ],
+      "color": "#ff0000",
+      "isCollection": true
+    },
+    {
+      "id": "9f1747a632f8",
+      "date": "2027-02-24",
+      "wasteTypeId": "11",
+      "wasteTypeName": "Svoz bioodpadu interval 28 dnů",
+      "shortName": "Bioodpad (28 dní)",
+      "description": "Svoz bioodpadu interval 28 dnů",
+      "note": "",
+      "places": [
+        "Loštice",
+        "Žádlovice a Vlčice"
+      ],
+      "color": "#37b44a",
+      "isCollection": true
+    },
+    {
+      "id": "718e1f730fb2",
+      "date": "2027-02-24",
+      "wasteTypeId": "4",
+      "wasteTypeName": "Provozní doba sběrného dvora",
+      "shortName": "Sběrný dvůr (Po, St)",
+      "description": "Pondělí od 10:00 do 12:00 a od 13:00 do 17:00 hod.\nStředa od 13:00 hod. do 17:00 hod.",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#333333",
+      "isCollection": false
+    },
+    {
+      "id": "d9056dd090cc",
+      "date": "2027-03-01",
+      "wasteTypeId": "4",
+      "wasteTypeName": "Provozní doba sběrného dvora",
+      "shortName": "Sběrný dvůr (Po, St)",
+      "description": "Pondělí od 10:00 do 12:00 a od 13:00 do 17:00 hod.\nStředa od 13:00 hod. do 17:00 hod.",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#333333",
+      "isCollection": false
+    },
+    {
+      "id": "5160c82ee360",
+      "date": "2027-03-03",
+      "wasteTypeId": "2",
+      "wasteTypeName": "Pytlový sběr plastů",
+      "shortName": "Plasty (pytlový sběr)",
+      "description": "Pytlový sběr plastů, plechových obalů a jedlého oleje (vždy první středu v měsíci)",
+      "note": "",
+      "places": [
+        "Loštice"
+      ],
+      "color": "#ffff00",
+      "isCollection": true
+    },
+    {
+      "id": "6bc2f99b9b41",
+      "date": "2027-03-03",
+      "wasteTypeId": "3",
+      "wasteTypeName": "Sběr potravinářských olejů",
+      "shortName": "Potravinářské oleje",
+      "description": "Potravinářské oleje je možno v uzavřené nádobě postavit k pytlovému sběru odpadů",
+      "note": "",
+      "places": [
+        "Loštice"
+      ],
+      "color": "#ed008c",
+      "isCollection": true
+    },
+    {
+      "id": "88bdf00f5e02",
+      "date": "2027-03-03",
+      "wasteTypeId": "4",
+      "wasteTypeName": "Provozní doba sběrného dvora",
+      "shortName": "Sběrný dvůr (Po, St)",
+      "description": "Pondělí od 10:00 do 12:00 a od 13:00 do 17:00 hod.\nStředa od 13:00 hod. do 17:00 hod.",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#333333",
+      "isCollection": false
+    },
+    {
+      "id": "458de35f7aa3",
+      "date": "2027-03-06",
+      "wasteTypeId": "6",
+      "wasteTypeName": "Provozní doba sběrného dvora víkend",
+      "shortName": "Sběrný dvůr (Víkend)",
+      "description": "Sobota od 08:00 do 12:00 hod. (lichý týden)",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#555555",
+      "isCollection": false
+    },
+    {
+      "id": "5f2fd901fd39",
+      "date": "2027-03-08",
+      "wasteTypeId": "4",
+      "wasteTypeName": "Provozní doba sběrného dvora",
+      "shortName": "Sběrný dvůr (Po, St)",
+      "description": "Pondělí od 10:00 do 12:00 a od 13:00 do 17:00 hod.\nStředa od 13:00 hod. do 17:00 hod.",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#333333",
+      "isCollection": false
+    },
+    {
+      "id": "05f4f233a80f",
+      "date": "2027-03-09",
+      "wasteTypeId": "7",
+      "wasteTypeName": "Svoz směsného komunálního odpadu - 14 denní interval svozu SKO",
+      "shortName": "Komunální odpad (14 dní)",
+      "description": "Svoz směsného komunálního odpadu - 14 denní interval svozu SKO",
+      "note": "",
+      "places": [
+        "Loštice"
+      ],
+      "color": "#00aeef",
+      "isCollection": true
+    },
+    {
+      "id": "27cea43fed20",
+      "date": "2027-03-09",
+      "wasteTypeId": "12",
+      "wasteTypeName": "Svoz směsného komunálního odpadu - 28 denní interval svozu SKO",
+      "shortName": "Komunální odpad (28 dní)",
+      "description": "Svoz směsného komunálního odpadu - 28 denní interval svozu SKO",
+      "note": "",
+      "places": [
+        "Loštice",
+        "Žádlovice a Vlčice"
+      ],
+      "color": "#fdc68c",
+      "isCollection": true
+    },
+    {
+      "id": "c537076c478b",
+      "date": "2027-03-10",
+      "wasteTypeId": "4",
+      "wasteTypeName": "Provozní doba sběrného dvora",
+      "shortName": "Sběrný dvůr (Po, St)",
+      "description": "Pondělí od 10:00 do 12:00 a od 13:00 do 17:00 hod.\nStředa od 13:00 hod. do 17:00 hod.",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#333333",
+      "isCollection": false
+    },
+    {
+      "id": "a2bebed151d5",
+      "date": "2027-03-15",
+      "wasteTypeId": "4",
+      "wasteTypeName": "Provozní doba sběrného dvora",
+      "shortName": "Sběrný dvůr (Po, St)",
+      "description": "Pondělí od 10:00 do 12:00 a od 13:00 do 17:00 hod.\nStředa od 13:00 hod. do 17:00 hod.",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#333333",
+      "isCollection": false
+    },
+    {
+      "id": "522af3de266f",
+      "date": "2027-03-17",
+      "wasteTypeId": "4",
+      "wasteTypeName": "Provozní doba sběrného dvora",
+      "shortName": "Sběrný dvůr (Po, St)",
+      "description": "Pondělí od 10:00 do 12:00 a od 13:00 do 17:00 hod.\nStředa od 13:00 hod. do 17:00 hod.",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#333333",
+      "isCollection": false
+    },
+    {
+      "id": "17ec7c784503",
+      "date": "2027-03-20",
+      "wasteTypeId": "6",
+      "wasteTypeName": "Provozní doba sběrného dvora víkend",
+      "shortName": "Sběrný dvůr (Víkend)",
+      "description": "Sobota od 08:00 do 12:00 hod. (lichý týden)",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#555555",
+      "isCollection": false
+    },
+    {
+      "id": "82aa50b8e01f",
+      "date": "2027-03-22",
+      "wasteTypeId": "4",
+      "wasteTypeName": "Provozní doba sběrného dvora",
+      "shortName": "Sběrný dvůr (Po, St)",
+      "description": "Pondělí od 10:00 do 12:00 a od 13:00 do 17:00 hod.\nStředa od 13:00 hod. do 17:00 hod.",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#333333",
+      "isCollection": false
+    },
+    {
+      "id": "d8e8ec4fdf0c",
+      "date": "2027-03-23",
+      "wasteTypeId": "7",
+      "wasteTypeName": "Svoz směsného komunálního odpadu - 14 denní interval svozu SKO",
+      "shortName": "Komunální odpad (14 dní)",
+      "description": "Svoz směsného komunálního odpadu - 14 denní interval svozu SKO",
+      "note": "",
+      "places": [
+        "Loštice"
+      ],
+      "color": "#00aeef",
+      "isCollection": true
+    },
+    {
+      "id": "f232f758f46e",
+      "date": "2027-03-24",
+      "wasteTypeId": "10",
+      "wasteTypeName": "Svoz bioodpadu interval 14 dnů",
+      "shortName": "Bioodpad (14 dní)",
+      "description": "Svoz bioodpadu interval 14 dnů",
+      "note": "",
+      "places": [
+        "Loštice",
+        "Žádlovice a Vlčice"
+      ],
+      "color": "#ff0000",
+      "isCollection": true
+    },
+    {
+      "id": "60debf60a43f",
+      "date": "2027-03-24",
+      "wasteTypeId": "11",
+      "wasteTypeName": "Svoz bioodpadu interval 28 dnů",
+      "shortName": "Bioodpad (28 dní)",
+      "description": "Svoz bioodpadu interval 28 dnů",
+      "note": "",
+      "places": [
+        "Loštice",
+        "Žádlovice a Vlčice"
+      ],
+      "color": "#37b44a",
+      "isCollection": true
+    },
+    {
+      "id": "9e30024b8e6b",
+      "date": "2027-03-24",
+      "wasteTypeId": "4",
+      "wasteTypeName": "Provozní doba sběrného dvora",
+      "shortName": "Sběrný dvůr (Po, St)",
+      "description": "Pondělí od 10:00 do 12:00 a od 13:00 do 17:00 hod.\nStředa od 13:00 hod. do 17:00 hod.",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#333333",
+      "isCollection": false
+    },
+    {
+      "id": "83129bdefd29",
+      "date": "2027-03-31",
+      "wasteTypeId": "4",
+      "wasteTypeName": "Provozní doba sběrného dvora",
+      "shortName": "Sběrný dvůr (Po, St)",
+      "description": "Pondělí od 10:00 do 12:00 a od 13:00 do 17:00 hod.\nStředa od 13:00 hod. do 17:00 hod.",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#333333",
+      "isCollection": false
+    },
+    {
+      "id": "389ae36db03b",
+      "date": "2027-04-03",
+      "wasteTypeId": "6",
+      "wasteTypeName": "Provozní doba sběrného dvora víkend",
+      "shortName": "Sběrný dvůr (Víkend)",
+      "description": "Sobota od 08:00 do 12:00 hod. (lichý týden)",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#555555",
+      "isCollection": false
+    },
+    {
+      "id": "78e6752f1aea",
+      "date": "2027-04-05",
+      "wasteTypeId": "4",
+      "wasteTypeName": "Provozní doba sběrného dvora",
+      "shortName": "Sběrný dvůr (Po, St)",
+      "description": "Pondělí od 10:00 do 12:00 a od 13:00 do 17:00 hod.\nStředa od 13:00 hod. do 17:00 hod.",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#333333",
+      "isCollection": false
+    },
+    {
+      "id": "f00aa23bd0f8",
+      "date": "2027-04-06",
+      "wasteTypeId": "7",
+      "wasteTypeName": "Svoz směsného komunálního odpadu - 14 denní interval svozu SKO",
+      "shortName": "Komunální odpad (14 dní)",
+      "description": "Svoz směsného komunálního odpadu - 14 denní interval svozu SKO",
+      "note": "",
+      "places": [
+        "Loštice"
+      ],
+      "color": "#00aeef",
+      "isCollection": true
+    },
+    {
+      "id": "77101ada363f",
+      "date": "2027-04-06",
+      "wasteTypeId": "12",
+      "wasteTypeName": "Svoz směsného komunálního odpadu - 28 denní interval svozu SKO",
+      "shortName": "Komunální odpad (28 dní)",
+      "description": "Svoz směsného komunálního odpadu - 28 denní interval svozu SKO",
+      "note": "",
+      "places": [
+        "Loštice",
+        "Žádlovice a Vlčice"
+      ],
+      "color": "#fdc68c",
+      "isCollection": true
+    },
+    {
+      "id": "9ec6a10af1c9",
+      "date": "2027-04-07",
+      "wasteTypeId": "10",
+      "wasteTypeName": "Svoz bioodpadu interval 14 dnů",
+      "shortName": "Bioodpad (14 dní)",
+      "description": "Svoz bioodpadu interval 14 dnů",
+      "note": "",
+      "places": [
+        "Loštice",
+        "Žádlovice a Vlčice"
+      ],
+      "color": "#ff0000",
+      "isCollection": true
+    },
+    {
+      "id": "d842afc7bffa",
+      "date": "2027-04-07",
+      "wasteTypeId": "2",
+      "wasteTypeName": "Pytlový sběr plastů",
+      "shortName": "Plasty (pytlový sběr)",
+      "description": "Pytlový sběr plastů, plechových obalů a jedlého oleje (vždy první středu v měsíci)",
+      "note": "",
+      "places": [
+        "Loštice"
+      ],
+      "color": "#ffff00",
+      "isCollection": true
+    },
+    {
+      "id": "f9292a946cfe",
+      "date": "2027-04-07",
+      "wasteTypeId": "3",
+      "wasteTypeName": "Sběr potravinářských olejů",
+      "shortName": "Potravinářské oleje",
+      "description": "Potravinářské oleje je možno v uzavřené nádobě postavit k pytlovému sběru odpadů",
+      "note": "",
+      "places": [
+        "Loštice"
+      ],
+      "color": "#ed008c",
+      "isCollection": true
+    },
+    {
+      "id": "dd1205412e91",
+      "date": "2027-04-07",
+      "wasteTypeId": "4",
+      "wasteTypeName": "Provozní doba sběrného dvora",
+      "shortName": "Sběrný dvůr (Po, St)",
+      "description": "Pondělí od 10:00 do 12:00 a od 13:00 do 17:00 hod.\nStředa od 13:00 hod. do 17:00 hod.",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#333333",
+      "isCollection": false
+    },
+    {
+      "id": "fbe5a5941863",
+      "date": "2027-04-12",
+      "wasteTypeId": "4",
+      "wasteTypeName": "Provozní doba sběrného dvora",
+      "shortName": "Sběrný dvůr (Po, St)",
+      "description": "Pondělí od 10:00 do 12:00 a od 13:00 do 17:00 hod.\nStředa od 13:00 hod. do 17:00 hod.",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#333333",
+      "isCollection": false
+    },
+    {
+      "id": "149a31c2f384",
+      "date": "2027-04-14",
+      "wasteTypeId": "4",
+      "wasteTypeName": "Provozní doba sběrného dvora",
+      "shortName": "Sběrný dvůr (Po, St)",
+      "description": "Pondělí od 10:00 do 12:00 a od 13:00 do 17:00 hod.\nStředa od 13:00 hod. do 17:00 hod.",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#333333",
+      "isCollection": false
+    },
+    {
+      "id": "cbe3305c540f",
+      "date": "2027-04-17",
+      "wasteTypeId": "6",
+      "wasteTypeName": "Provozní doba sběrného dvora víkend",
+      "shortName": "Sběrný dvůr (Víkend)",
+      "description": "Sobota od 08:00 do 12:00 hod. (lichý týden)",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#555555",
+      "isCollection": false
+    },
+    {
+      "id": "2955a0594410",
+      "date": "2027-04-19",
+      "wasteTypeId": "4",
+      "wasteTypeName": "Provozní doba sběrného dvora",
+      "shortName": "Sběrný dvůr (Po, St)",
+      "description": "Pondělí od 10:00 do 12:00 a od 13:00 do 17:00 hod.\nStředa od 13:00 hod. do 17:00 hod.",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#333333",
+      "isCollection": false
+    },
+    {
+      "id": "9fa6d17a3949",
+      "date": "2027-04-20",
+      "wasteTypeId": "7",
+      "wasteTypeName": "Svoz směsného komunálního odpadu - 14 denní interval svozu SKO",
+      "shortName": "Komunální odpad (14 dní)",
+      "description": "Svoz směsného komunálního odpadu - 14 denní interval svozu SKO",
+      "note": "",
+      "places": [
+        "Loštice"
+      ],
+      "color": "#00aeef",
+      "isCollection": true
+    },
+    {
+      "id": "0e053a58195a",
+      "date": "2027-04-21",
+      "wasteTypeId": "10",
+      "wasteTypeName": "Svoz bioodpadu interval 14 dnů",
+      "shortName": "Bioodpad (14 dní)",
+      "description": "Svoz bioodpadu interval 14 dnů",
+      "note": "",
+      "places": [
+        "Loštice",
+        "Žádlovice a Vlčice"
+      ],
+      "color": "#ff0000",
+      "isCollection": true
+    },
+    {
+      "id": "f24ec04091ab",
+      "date": "2027-04-21",
+      "wasteTypeId": "11",
+      "wasteTypeName": "Svoz bioodpadu interval 28 dnů",
+      "shortName": "Bioodpad (28 dní)",
+      "description": "Svoz bioodpadu interval 28 dnů",
+      "note": "",
+      "places": [
+        "Loštice",
+        "Žádlovice a Vlčice"
+      ],
+      "color": "#37b44a",
+      "isCollection": true
+    },
+    {
+      "id": "7859380b8d78",
+      "date": "2027-04-21",
+      "wasteTypeId": "4",
+      "wasteTypeName": "Provozní doba sběrného dvora",
+      "shortName": "Sběrný dvůr (Po, St)",
+      "description": "Pondělí od 10:00 do 12:00 a od 13:00 do 17:00 hod.\nStředa od 13:00 hod. do 17:00 hod.",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#333333",
+      "isCollection": false
+    },
+    {
+      "id": "1cf969a0b898",
+      "date": "2027-04-26",
+      "wasteTypeId": "4",
+      "wasteTypeName": "Provozní doba sběrného dvora",
+      "shortName": "Sběrný dvůr (Po, St)",
+      "description": "Pondělí od 10:00 do 12:00 a od 13:00 do 17:00 hod.\nStředa od 13:00 hod. do 17:00 hod.",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#333333",
+      "isCollection": false
+    },
+    {
+      "id": "14e893ce6566",
+      "date": "2027-04-28",
+      "wasteTypeId": "4",
+      "wasteTypeName": "Provozní doba sběrného dvora",
+      "shortName": "Sběrný dvůr (Po, St)",
+      "description": "Pondělí od 10:00 do 12:00 a od 13:00 do 17:00 hod.\nStředa od 13:00 hod. do 17:00 hod.",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#333333",
+      "isCollection": false
+    },
+    {
+      "id": "6db6a6c0ccbd",
+      "date": "2027-05-03",
+      "wasteTypeId": "4",
+      "wasteTypeName": "Provozní doba sběrného dvora",
+      "shortName": "Sběrný dvůr (Po, St)",
+      "description": "Pondělí od 10:00 do 12:00 a od 13:00 do 17:00 hod.\nStředa od 13:00 hod. do 17:00 hod.",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#333333",
+      "isCollection": false
+    },
+    {
+      "id": "903728a0ce57",
+      "date": "2027-05-04",
+      "wasteTypeId": "7",
+      "wasteTypeName": "Svoz směsného komunálního odpadu - 14 denní interval svozu SKO",
+      "shortName": "Komunální odpad (14 dní)",
+      "description": "Svoz směsného komunálního odpadu - 14 denní interval svozu SKO",
+      "note": "",
+      "places": [
+        "Loštice"
+      ],
+      "color": "#00aeef",
+      "isCollection": true
+    },
+    {
+      "id": "ebc7f6b227e1",
+      "date": "2027-05-04",
+      "wasteTypeId": "12",
+      "wasteTypeName": "Svoz směsného komunálního odpadu - 28 denní interval svozu SKO",
+      "shortName": "Komunální odpad (28 dní)",
+      "description": "Svoz směsného komunálního odpadu - 28 denní interval svozu SKO",
+      "note": "",
+      "places": [
+        "Loštice",
+        "Žádlovice a Vlčice"
+      ],
+      "color": "#fdc68c",
+      "isCollection": true
+    },
+    {
+      "id": "be9886f9a87b",
+      "date": "2027-05-05",
+      "wasteTypeId": "10",
+      "wasteTypeName": "Svoz bioodpadu interval 14 dnů",
+      "shortName": "Bioodpad (14 dní)",
+      "description": "Svoz bioodpadu interval 14 dnů",
+      "note": "",
+      "places": [
+        "Loštice",
+        "Žádlovice a Vlčice"
+      ],
+      "color": "#ff0000",
+      "isCollection": true
+    },
+    {
+      "id": "368d4f076c2f",
+      "date": "2027-05-05",
+      "wasteTypeId": "2",
+      "wasteTypeName": "Pytlový sběr plastů",
+      "shortName": "Plasty (pytlový sběr)",
+      "description": "Pytlový sběr plastů, plechových obalů a jedlého oleje (vždy první středu v měsíci)",
+      "note": "",
+      "places": [
+        "Loštice"
+      ],
+      "color": "#ffff00",
+      "isCollection": true
+    },
+    {
+      "id": "23a3fa8904eb",
+      "date": "2027-05-05",
+      "wasteTypeId": "3",
+      "wasteTypeName": "Sběr potravinářských olejů",
+      "shortName": "Potravinářské oleje",
+      "description": "Potravinářské oleje je možno v uzavřené nádobě postavit k pytlovému sběru odpadů",
+      "note": "",
+      "places": [
+        "Loštice"
+      ],
+      "color": "#ed008c",
+      "isCollection": true
+    },
+    {
+      "id": "518e612849f5",
+      "date": "2027-05-05",
+      "wasteTypeId": "4",
+      "wasteTypeName": "Provozní doba sběrného dvora",
+      "shortName": "Sběrný dvůr (Po, St)",
+      "description": "Pondělí od 10:00 do 12:00 a od 13:00 do 17:00 hod.\nStředa od 13:00 hod. do 17:00 hod.",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#333333",
+      "isCollection": false
+    },
+    {
+      "id": "65b1d4687588",
+      "date": "2027-05-10",
+      "wasteTypeId": "4",
+      "wasteTypeName": "Provozní doba sběrného dvora",
+      "shortName": "Sběrný dvůr (Po, St)",
+      "description": "Pondělí od 10:00 do 12:00 a od 13:00 do 17:00 hod.\nStředa od 13:00 hod. do 17:00 hod.",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#333333",
+      "isCollection": false
+    },
+    {
+      "id": "e32d0e0ad083",
+      "date": "2027-05-12",
+      "wasteTypeId": "4",
+      "wasteTypeName": "Provozní doba sběrného dvora",
+      "shortName": "Sběrný dvůr (Po, St)",
+      "description": "Pondělí od 10:00 do 12:00 a od 13:00 do 17:00 hod.\nStředa od 13:00 hod. do 17:00 hod.",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#333333",
+      "isCollection": false
+    },
+    {
+      "id": "10b624bf6964",
+      "date": "2027-05-15",
+      "wasteTypeId": "6",
+      "wasteTypeName": "Provozní doba sběrného dvora víkend",
+      "shortName": "Sběrný dvůr (Víkend)",
+      "description": "Sobota od 08:00 do 12:00 hod. (lichý týden)",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#555555",
+      "isCollection": false
+    },
+    {
+      "id": "794b61587bfc",
+      "date": "2027-05-17",
+      "wasteTypeId": "4",
+      "wasteTypeName": "Provozní doba sběrného dvora",
+      "shortName": "Sběrný dvůr (Po, St)",
+      "description": "Pondělí od 10:00 do 12:00 a od 13:00 do 17:00 hod.\nStředa od 13:00 hod. do 17:00 hod.",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#333333",
+      "isCollection": false
+    },
+    {
+      "id": "185b11a23642",
+      "date": "2027-05-18",
+      "wasteTypeId": "7",
+      "wasteTypeName": "Svoz směsného komunálního odpadu - 14 denní interval svozu SKO",
+      "shortName": "Komunální odpad (14 dní)",
+      "description": "Svoz směsného komunálního odpadu - 14 denní interval svozu SKO",
+      "note": "",
+      "places": [
+        "Loštice"
+      ],
+      "color": "#00aeef",
+      "isCollection": true
+    },
+    {
+      "id": "b3f13d7547d6",
+      "date": "2027-05-19",
+      "wasteTypeId": "10",
+      "wasteTypeName": "Svoz bioodpadu interval 14 dnů",
+      "shortName": "Bioodpad (14 dní)",
+      "description": "Svoz bioodpadu interval 14 dnů",
+      "note": "",
+      "places": [
+        "Loštice",
+        "Žádlovice a Vlčice"
+      ],
+      "color": "#ff0000",
+      "isCollection": true
+    },
+    {
+      "id": "6077501a3d2a",
+      "date": "2027-05-19",
+      "wasteTypeId": "11",
+      "wasteTypeName": "Svoz bioodpadu interval 28 dnů",
+      "shortName": "Bioodpad (28 dní)",
+      "description": "Svoz bioodpadu interval 28 dnů",
+      "note": "",
+      "places": [
+        "Loštice",
+        "Žádlovice a Vlčice"
+      ],
+      "color": "#37b44a",
+      "isCollection": true
+    },
+    {
+      "id": "63c992c11913",
+      "date": "2027-05-19",
+      "wasteTypeId": "4",
+      "wasteTypeName": "Provozní doba sběrného dvora",
+      "shortName": "Sběrný dvůr (Po, St)",
+      "description": "Pondělí od 10:00 do 12:00 a od 13:00 do 17:00 hod.\nStředa od 13:00 hod. do 17:00 hod.",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#333333",
+      "isCollection": false
+    },
+    {
+      "id": "70fe2b90b92c",
+      "date": "2027-05-24",
+      "wasteTypeId": "4",
+      "wasteTypeName": "Provozní doba sběrného dvora",
+      "shortName": "Sběrný dvůr (Po, St)",
+      "description": "Pondělí od 10:00 do 12:00 a od 13:00 do 17:00 hod.\nStředa od 13:00 hod. do 17:00 hod.",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#333333",
+      "isCollection": false
+    },
+    {
+      "id": "2798930c15f1",
+      "date": "2027-05-26",
+      "wasteTypeId": "4",
+      "wasteTypeName": "Provozní doba sběrného dvora",
+      "shortName": "Sběrný dvůr (Po, St)",
+      "description": "Pondělí od 10:00 do 12:00 a od 13:00 do 17:00 hod.\nStředa od 13:00 hod. do 17:00 hod.",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#333333",
+      "isCollection": false
+    },
+    {
+      "id": "639317e54c0a",
+      "date": "2027-05-29",
+      "wasteTypeId": "6",
+      "wasteTypeName": "Provozní doba sběrného dvora víkend",
+      "shortName": "Sběrný dvůr (Víkend)",
+      "description": "Sobota od 08:00 do 12:00 hod. (lichý týden)",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#555555",
+      "isCollection": false
+    },
+    {
+      "id": "28db02e37fc1",
+      "date": "2027-05-31",
+      "wasteTypeId": "4",
+      "wasteTypeName": "Provozní doba sběrného dvora",
+      "shortName": "Sběrný dvůr (Po, St)",
+      "description": "Pondělí od 10:00 do 12:00 a od 13:00 do 17:00 hod.\nStředa od 13:00 hod. do 17:00 hod.",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#333333",
+      "isCollection": false
+    },
+    {
+      "id": "d0e51766505d",
+      "date": "2027-06-01",
+      "wasteTypeId": "7",
+      "wasteTypeName": "Svoz směsného komunálního odpadu - 14 denní interval svozu SKO",
+      "shortName": "Komunální odpad (14 dní)",
+      "description": "Svoz směsného komunálního odpadu - 14 denní interval svozu SKO",
+      "note": "",
+      "places": [
+        "Loštice"
+      ],
+      "color": "#00aeef",
+      "isCollection": true
+    },
+    {
+      "id": "e7b63778f1b4",
+      "date": "2027-06-01",
+      "wasteTypeId": "12",
+      "wasteTypeName": "Svoz směsného komunálního odpadu - 28 denní interval svozu SKO",
+      "shortName": "Komunální odpad (28 dní)",
+      "description": "Svoz směsného komunálního odpadu - 28 denní interval svozu SKO",
+      "note": "",
+      "places": [
+        "Loštice",
+        "Žádlovice a Vlčice"
+      ],
+      "color": "#fdc68c",
+      "isCollection": true
+    },
+    {
+      "id": "011c567517e5",
+      "date": "2027-06-02",
+      "wasteTypeId": "10",
+      "wasteTypeName": "Svoz bioodpadu interval 14 dnů",
+      "shortName": "Bioodpad (14 dní)",
+      "description": "Svoz bioodpadu interval 14 dnů",
+      "note": "",
+      "places": [
+        "Loštice",
+        "Žádlovice a Vlčice"
+      ],
+      "color": "#ff0000",
+      "isCollection": true
+    },
+    {
+      "id": "495e6a6178a7",
+      "date": "2027-06-02",
+      "wasteTypeId": "2",
+      "wasteTypeName": "Pytlový sběr plastů",
+      "shortName": "Plasty (pytlový sběr)",
+      "description": "Pytlový sběr plastů, plechových obalů a jedlého oleje (vždy první středu v měsíci)",
+      "note": "",
+      "places": [
+        "Loštice"
+      ],
+      "color": "#ffff00",
+      "isCollection": true
+    },
+    {
+      "id": "02da687df25d",
+      "date": "2027-06-02",
+      "wasteTypeId": "3",
+      "wasteTypeName": "Sběr potravinářských olejů",
+      "shortName": "Potravinářské oleje",
+      "description": "Potravinářské oleje je možno v uzavřené nádobě postavit k pytlovému sběru odpadů",
+      "note": "",
+      "places": [
+        "Loštice"
+      ],
+      "color": "#ed008c",
+      "isCollection": true
+    },
+    {
+      "id": "f661b5727ed7",
+      "date": "2027-06-02",
+      "wasteTypeId": "4",
+      "wasteTypeName": "Provozní doba sběrného dvora",
+      "shortName": "Sběrný dvůr (Po, St)",
+      "description": "Pondělí od 10:00 do 12:00 a od 13:00 do 17:00 hod.\nStředa od 13:00 hod. do 17:00 hod.",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#333333",
+      "isCollection": false
+    },
+    {
+      "id": "189de53d6ea4",
+      "date": "2027-06-07",
+      "wasteTypeId": "4",
+      "wasteTypeName": "Provozní doba sběrného dvora",
+      "shortName": "Sběrný dvůr (Po, St)",
+      "description": "Pondělí od 10:00 do 12:00 a od 13:00 do 17:00 hod.\nStředa od 13:00 hod. do 17:00 hod.",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#333333",
+      "isCollection": false
+    },
+    {
+      "id": "cc0d4f8c1b44",
+      "date": "2027-06-09",
+      "wasteTypeId": "4",
+      "wasteTypeName": "Provozní doba sběrného dvora",
+      "shortName": "Sběrný dvůr (Po, St)",
+      "description": "Pondělí od 10:00 do 12:00 a od 13:00 do 17:00 hod.\nStředa od 13:00 hod. do 17:00 hod.",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#333333",
+      "isCollection": false
+    },
+    {
+      "id": "0e931c7e4123",
+      "date": "2027-06-12",
+      "wasteTypeId": "6",
+      "wasteTypeName": "Provozní doba sběrného dvora víkend",
+      "shortName": "Sběrný dvůr (Víkend)",
+      "description": "Sobota od 08:00 do 12:00 hod. (lichý týden)",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#555555",
+      "isCollection": false
+    },
+    {
+      "id": "c2be582a0de2",
+      "date": "2027-06-14",
+      "wasteTypeId": "4",
+      "wasteTypeName": "Provozní doba sběrného dvora",
+      "shortName": "Sběrný dvůr (Po, St)",
+      "description": "Pondělí od 10:00 do 12:00 a od 13:00 do 17:00 hod.\nStředa od 13:00 hod. do 17:00 hod.",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#333333",
+      "isCollection": false
+    },
+    {
+      "id": "3aa91083f17b",
+      "date": "2027-06-15",
+      "wasteTypeId": "7",
+      "wasteTypeName": "Svoz směsného komunálního odpadu - 14 denní interval svozu SKO",
+      "shortName": "Komunální odpad (14 dní)",
+      "description": "Svoz směsného komunálního odpadu - 14 denní interval svozu SKO",
+      "note": "",
+      "places": [
+        "Loštice"
+      ],
+      "color": "#00aeef",
+      "isCollection": true
+    },
+    {
+      "id": "dc88143f4114",
+      "date": "2027-06-16",
+      "wasteTypeId": "10",
+      "wasteTypeName": "Svoz bioodpadu interval 14 dnů",
+      "shortName": "Bioodpad (14 dní)",
+      "description": "Svoz bioodpadu interval 14 dnů",
+      "note": "",
+      "places": [
+        "Loštice",
+        "Žádlovice a Vlčice"
+      ],
+      "color": "#ff0000",
+      "isCollection": true
+    },
+    {
+      "id": "ad4e0054d419",
+      "date": "2027-06-16",
+      "wasteTypeId": "11",
+      "wasteTypeName": "Svoz bioodpadu interval 28 dnů",
+      "shortName": "Bioodpad (28 dní)",
+      "description": "Svoz bioodpadu interval 28 dnů",
+      "note": "",
+      "places": [
+        "Loštice",
+        "Žádlovice a Vlčice"
+      ],
+      "color": "#37b44a",
+      "isCollection": true
+    },
+    {
+      "id": "56d58abc27ce",
+      "date": "2027-06-16",
+      "wasteTypeId": "4",
+      "wasteTypeName": "Provozní doba sběrného dvora",
+      "shortName": "Sběrný dvůr (Po, St)",
+      "description": "Pondělí od 10:00 do 12:00 a od 13:00 do 17:00 hod.\nStředa od 13:00 hod. do 17:00 hod.",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#333333",
+      "isCollection": false
+    },
+    {
+      "id": "ae14aafc357c",
+      "date": "2027-06-21",
+      "wasteTypeId": "4",
+      "wasteTypeName": "Provozní doba sběrného dvora",
+      "shortName": "Sběrný dvůr (Po, St)",
+      "description": "Pondělí od 10:00 do 12:00 a od 13:00 do 17:00 hod.\nStředa od 13:00 hod. do 17:00 hod.",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#333333",
+      "isCollection": false
+    },
+    {
+      "id": "23ef5c9b15ed",
+      "date": "2027-06-23",
+      "wasteTypeId": "4",
+      "wasteTypeName": "Provozní doba sběrného dvora",
+      "shortName": "Sběrný dvůr (Po, St)",
+      "description": "Pondělí od 10:00 do 12:00 a od 13:00 do 17:00 hod.\nStředa od 13:00 hod. do 17:00 hod.",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#333333",
+      "isCollection": false
+    },
+    {
+      "id": "6ad19aae432d",
+      "date": "2027-06-26",
+      "wasteTypeId": "6",
+      "wasteTypeName": "Provozní doba sběrného dvora víkend",
+      "shortName": "Sběrný dvůr (Víkend)",
+      "description": "Sobota od 08:00 do 12:00 hod. (lichý týden)",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#555555",
+      "isCollection": false
+    },
+    {
+      "id": "0f2d6aea43cb",
+      "date": "2027-06-28",
+      "wasteTypeId": "4",
+      "wasteTypeName": "Provozní doba sběrného dvora",
+      "shortName": "Sběrný dvůr (Po, St)",
+      "description": "Pondělí od 10:00 do 12:00 a od 13:00 do 17:00 hod.\nStředa od 13:00 hod. do 17:00 hod.",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#333333",
+      "isCollection": false
+    },
+    {
+      "id": "d325583b8670",
+      "date": "2027-06-29",
+      "wasteTypeId": "7",
+      "wasteTypeName": "Svoz směsného komunálního odpadu - 14 denní interval svozu SKO",
+      "shortName": "Komunální odpad (14 dní)",
+      "description": "Svoz směsného komunálního odpadu - 14 denní interval svozu SKO",
+      "note": "",
+      "places": [
+        "Loštice"
+      ],
+      "color": "#00aeef",
+      "isCollection": true
+    },
+    {
+      "id": "fe2fe8337887",
+      "date": "2027-06-29",
+      "wasteTypeId": "12",
+      "wasteTypeName": "Svoz směsného komunálního odpadu - 28 denní interval svozu SKO",
+      "shortName": "Komunální odpad (28 dní)",
+      "description": "Svoz směsného komunálního odpadu - 28 denní interval svozu SKO",
+      "note": "",
+      "places": [
+        "Loštice",
+        "Žádlovice a Vlčice"
+      ],
+      "color": "#fdc68c",
+      "isCollection": true
+    },
+    {
+      "id": "348b7c90785c",
+      "date": "2027-06-30",
+      "wasteTypeId": "10",
+      "wasteTypeName": "Svoz bioodpadu interval 14 dnů",
+      "shortName": "Bioodpad (14 dní)",
+      "description": "Svoz bioodpadu interval 14 dnů",
+      "note": "",
+      "places": [
+        "Loštice",
+        "Žádlovice a Vlčice"
+      ],
+      "color": "#ff0000",
+      "isCollection": true
+    },
+    {
+      "id": "885c725c8f6c",
+      "date": "2027-06-30",
+      "wasteTypeId": "4",
+      "wasteTypeName": "Provozní doba sběrného dvora",
+      "shortName": "Sběrný dvůr (Po, St)",
+      "description": "Pondělí od 10:00 do 12:00 a od 13:00 do 17:00 hod.\nStředa od 13:00 hod. do 17:00 hod.",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#333333",
+      "isCollection": false
+    },
+    {
+      "id": "43632cd365db",
+      "date": "2027-07-07",
+      "wasteTypeId": "2",
+      "wasteTypeName": "Pytlový sběr plastů",
+      "shortName": "Plasty (pytlový sběr)",
+      "description": "Pytlový sběr plastů, plechových obalů a jedlého oleje (vždy první středu v měsíci)",
+      "note": "",
+      "places": [
+        "Loštice"
+      ],
+      "color": "#ffff00",
+      "isCollection": true
+    },
+    {
+      "id": "2a74640643de",
+      "date": "2027-07-07",
+      "wasteTypeId": "3",
+      "wasteTypeName": "Sběr potravinářských olejů",
+      "shortName": "Potravinářské oleje",
+      "description": "Potravinářské oleje je možno v uzavřené nádobě postavit k pytlovému sběru odpadů",
+      "note": "",
+      "places": [
+        "Loštice"
+      ],
+      "color": "#ed008c",
+      "isCollection": true
+    },
+    {
+      "id": "bbcf5cff504a",
+      "date": "2027-07-07",
+      "wasteTypeId": "4",
+      "wasteTypeName": "Provozní doba sběrného dvora",
+      "shortName": "Sběrný dvůr (Po, St)",
+      "description": "Pondělí od 10:00 do 12:00 a od 13:00 do 17:00 hod.\nStředa od 13:00 hod. do 17:00 hod.",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#333333",
+      "isCollection": false
+    },
+    {
+      "id": "64645169ac0c",
+      "date": "2027-07-10",
+      "wasteTypeId": "6",
+      "wasteTypeName": "Provozní doba sběrného dvora víkend",
+      "shortName": "Sběrný dvůr (Víkend)",
+      "description": "Sobota od 08:00 do 12:00 hod. (lichý týden)",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#555555",
+      "isCollection": false
+    },
+    {
+      "id": "0fd75ead740b",
+      "date": "2027-07-12",
+      "wasteTypeId": "4",
+      "wasteTypeName": "Provozní doba sběrného dvora",
+      "shortName": "Sběrný dvůr (Po, St)",
+      "description": "Pondělí od 10:00 do 12:00 a od 13:00 do 17:00 hod.\nStředa od 13:00 hod. do 17:00 hod.",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#333333",
+      "isCollection": false
+    },
+    {
+      "id": "0b09ca208ae0",
+      "date": "2027-07-13",
+      "wasteTypeId": "7",
+      "wasteTypeName": "Svoz směsného komunálního odpadu - 14 denní interval svozu SKO",
+      "shortName": "Komunální odpad (14 dní)",
+      "description": "Svoz směsného komunálního odpadu - 14 denní interval svozu SKO",
+      "note": "",
+      "places": [
+        "Loštice"
+      ],
+      "color": "#00aeef",
+      "isCollection": true
+    },
+    {
+      "id": "f08cb6a81ba0",
+      "date": "2027-07-14",
+      "wasteTypeId": "10",
+      "wasteTypeName": "Svoz bioodpadu interval 14 dnů",
+      "shortName": "Bioodpad (14 dní)",
+      "description": "Svoz bioodpadu interval 14 dnů",
+      "note": "",
+      "places": [
+        "Loštice",
+        "Žádlovice a Vlčice"
+      ],
+      "color": "#ff0000",
+      "isCollection": true
+    },
+    {
+      "id": "9beb0166a7c1",
+      "date": "2027-07-14",
+      "wasteTypeId": "11",
+      "wasteTypeName": "Svoz bioodpadu interval 28 dnů",
+      "shortName": "Bioodpad (28 dní)",
+      "description": "Svoz bioodpadu interval 28 dnů",
+      "note": "",
+      "places": [
+        "Loštice",
+        "Žádlovice a Vlčice"
+      ],
+      "color": "#37b44a",
+      "isCollection": true
+    },
+    {
+      "id": "160d49795c3d",
+      "date": "2027-07-14",
+      "wasteTypeId": "4",
+      "wasteTypeName": "Provozní doba sběrného dvora",
+      "shortName": "Sběrný dvůr (Po, St)",
+      "description": "Pondělí od 10:00 do 12:00 a od 13:00 do 17:00 hod.\nStředa od 13:00 hod. do 17:00 hod.",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#333333",
+      "isCollection": false
+    },
+    {
+      "id": "dbce80f856ea",
+      "date": "2027-07-19",
+      "wasteTypeId": "4",
+      "wasteTypeName": "Provozní doba sběrného dvora",
+      "shortName": "Sběrný dvůr (Po, St)",
+      "description": "Pondělí od 10:00 do 12:00 a od 13:00 do 17:00 hod.\nStředa od 13:00 hod. do 17:00 hod.",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#333333",
+      "isCollection": false
+    },
+    {
+      "id": "5c2e6bf43219",
+      "date": "2027-07-21",
+      "wasteTypeId": "4",
+      "wasteTypeName": "Provozní doba sběrného dvora",
+      "shortName": "Sběrný dvůr (Po, St)",
+      "description": "Pondělí od 10:00 do 12:00 a od 13:00 do 17:00 hod.\nStředa od 13:00 hod. do 17:00 hod.",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#333333",
+      "isCollection": false
+    },
+    {
+      "id": "cc6b8c9b7882",
+      "date": "2027-07-24",
+      "wasteTypeId": "6",
+      "wasteTypeName": "Provozní doba sběrného dvora víkend",
+      "shortName": "Sběrný dvůr (Víkend)",
+      "description": "Sobota od 08:00 do 12:00 hod. (lichý týden)",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#555555",
+      "isCollection": false
+    },
+    {
+      "id": "996a58d4a4fa",
+      "date": "2027-07-26",
+      "wasteTypeId": "4",
+      "wasteTypeName": "Provozní doba sběrného dvora",
+      "shortName": "Sběrný dvůr (Po, St)",
+      "description": "Pondělí od 10:00 do 12:00 a od 13:00 do 17:00 hod.\nStředa od 13:00 hod. do 17:00 hod.",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#333333",
+      "isCollection": false
+    },
+    {
+      "id": "3e4ef41d03f8",
+      "date": "2027-07-27",
+      "wasteTypeId": "7",
+      "wasteTypeName": "Svoz směsného komunálního odpadu - 14 denní interval svozu SKO",
+      "shortName": "Komunální odpad (14 dní)",
+      "description": "Svoz směsného komunálního odpadu - 14 denní interval svozu SKO",
+      "note": "",
+      "places": [
+        "Loštice"
+      ],
+      "color": "#00aeef",
+      "isCollection": true
+    },
+    {
+      "id": "88f6f236af2f",
+      "date": "2027-07-27",
+      "wasteTypeId": "12",
+      "wasteTypeName": "Svoz směsného komunálního odpadu - 28 denní interval svozu SKO",
+      "shortName": "Komunální odpad (28 dní)",
+      "description": "Svoz směsného komunálního odpadu - 28 denní interval svozu SKO",
+      "note": "",
+      "places": [
+        "Loštice",
+        "Žádlovice a Vlčice"
+      ],
+      "color": "#fdc68c",
+      "isCollection": true
+    },
+    {
+      "id": "2a46d37f4eb1",
+      "date": "2027-07-28",
+      "wasteTypeId": "10",
+      "wasteTypeName": "Svoz bioodpadu interval 14 dnů",
+      "shortName": "Bioodpad (14 dní)",
+      "description": "Svoz bioodpadu interval 14 dnů",
+      "note": "",
+      "places": [
+        "Loštice",
+        "Žádlovice a Vlčice"
+      ],
+      "color": "#ff0000",
+      "isCollection": true
+    },
+    {
+      "id": "aff23c35615d",
+      "date": "2027-07-28",
+      "wasteTypeId": "4",
+      "wasteTypeName": "Provozní doba sběrného dvora",
+      "shortName": "Sběrný dvůr (Po, St)",
+      "description": "Pondělí od 10:00 do 12:00 a od 13:00 do 17:00 hod.\nStředa od 13:00 hod. do 17:00 hod.",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#333333",
+      "isCollection": false
+    },
+    {
+      "id": "cf79bb0127af",
+      "date": "2027-08-02",
+      "wasteTypeId": "4",
+      "wasteTypeName": "Provozní doba sběrného dvora",
+      "shortName": "Sběrný dvůr (Po, St)",
+      "description": "Pondělí od 10:00 do 12:00 a od 13:00 do 17:00 hod.\nStředa od 13:00 hod. do 17:00 hod.",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#333333",
+      "isCollection": false
+    },
+    {
+      "id": "5ff4e1ae0552",
+      "date": "2027-08-04",
+      "wasteTypeId": "2",
+      "wasteTypeName": "Pytlový sběr plastů",
+      "shortName": "Plasty (pytlový sběr)",
+      "description": "Pytlový sběr plastů, plechových obalů a jedlého oleje (vždy první středu v měsíci)",
+      "note": "",
+      "places": [
+        "Loštice"
+      ],
+      "color": "#ffff00",
+      "isCollection": true
+    },
+    {
+      "id": "ed13da47f172",
+      "date": "2027-08-04",
+      "wasteTypeId": "3",
+      "wasteTypeName": "Sběr potravinářských olejů",
+      "shortName": "Potravinářské oleje",
+      "description": "Potravinářské oleje je možno v uzavřené nádobě postavit k pytlovému sběru odpadů",
+      "note": "",
+      "places": [
+        "Loštice"
+      ],
+      "color": "#ed008c",
+      "isCollection": true
+    },
+    {
+      "id": "7a868f4f67ef",
+      "date": "2027-08-04",
+      "wasteTypeId": "4",
+      "wasteTypeName": "Provozní doba sběrného dvora",
+      "shortName": "Sběrný dvůr (Po, St)",
+      "description": "Pondělí od 10:00 do 12:00 a od 13:00 do 17:00 hod.\nStředa od 13:00 hod. do 17:00 hod.",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#333333",
+      "isCollection": false
+    },
+    {
+      "id": "a4af4b5d2454",
+      "date": "2027-08-07",
+      "wasteTypeId": "6",
+      "wasteTypeName": "Provozní doba sběrného dvora víkend",
+      "shortName": "Sběrný dvůr (Víkend)",
+      "description": "Sobota od 08:00 do 12:00 hod. (lichý týden)",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#555555",
+      "isCollection": false
+    },
+    {
+      "id": "147563aac2ba",
+      "date": "2027-08-09",
+      "wasteTypeId": "4",
+      "wasteTypeName": "Provozní doba sběrného dvora",
+      "shortName": "Sběrný dvůr (Po, St)",
+      "description": "Pondělí od 10:00 do 12:00 a od 13:00 do 17:00 hod.\nStředa od 13:00 hod. do 17:00 hod.",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#333333",
+      "isCollection": false
+    },
+    {
+      "id": "f40c0d9a5cb6",
+      "date": "2027-08-10",
+      "wasteTypeId": "7",
+      "wasteTypeName": "Svoz směsného komunálního odpadu - 14 denní interval svozu SKO",
+      "shortName": "Komunální odpad (14 dní)",
+      "description": "Svoz směsného komunálního odpadu - 14 denní interval svozu SKO",
+      "note": "",
+      "places": [
+        "Loštice"
+      ],
+      "color": "#00aeef",
+      "isCollection": true
+    },
+    {
+      "id": "047943d87c40",
+      "date": "2027-08-11",
+      "wasteTypeId": "10",
+      "wasteTypeName": "Svoz bioodpadu interval 14 dnů",
+      "shortName": "Bioodpad (14 dní)",
+      "description": "Svoz bioodpadu interval 14 dnů",
+      "note": "",
+      "places": [
+        "Loštice",
+        "Žádlovice a Vlčice"
+      ],
+      "color": "#ff0000",
+      "isCollection": true
+    },
+    {
+      "id": "8171290f5b08",
+      "date": "2027-08-11",
+      "wasteTypeId": "11",
+      "wasteTypeName": "Svoz bioodpadu interval 28 dnů",
+      "shortName": "Bioodpad (28 dní)",
+      "description": "Svoz bioodpadu interval 28 dnů",
+      "note": "",
+      "places": [
+        "Loštice",
+        "Žádlovice a Vlčice"
+      ],
+      "color": "#37b44a",
+      "isCollection": true
+    },
+    {
+      "id": "d99cd0b2027c",
+      "date": "2027-08-11",
+      "wasteTypeId": "4",
+      "wasteTypeName": "Provozní doba sběrného dvora",
+      "shortName": "Sběrný dvůr (Po, St)",
+      "description": "Pondělí od 10:00 do 12:00 a od 13:00 do 17:00 hod.\nStředa od 13:00 hod. do 17:00 hod.",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#333333",
+      "isCollection": false
+    },
+    {
+      "id": "7671cc967818",
+      "date": "2027-08-16",
+      "wasteTypeId": "4",
+      "wasteTypeName": "Provozní doba sběrného dvora",
+      "shortName": "Sběrný dvůr (Po, St)",
+      "description": "Pondělí od 10:00 do 12:00 a od 13:00 do 17:00 hod.\nStředa od 13:00 hod. do 17:00 hod.",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#333333",
+      "isCollection": false
+    },
+    {
+      "id": "018c45510d54",
+      "date": "2027-08-18",
+      "wasteTypeId": "4",
+      "wasteTypeName": "Provozní doba sběrného dvora",
+      "shortName": "Sběrný dvůr (Po, St)",
+      "description": "Pondělí od 10:00 do 12:00 a od 13:00 do 17:00 hod.\nStředa od 13:00 hod. do 17:00 hod.",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#333333",
+      "isCollection": false
+    },
+    {
+      "id": "d21e6168d177",
+      "date": "2027-08-21",
+      "wasteTypeId": "6",
+      "wasteTypeName": "Provozní doba sběrného dvora víkend",
+      "shortName": "Sběrný dvůr (Víkend)",
+      "description": "Sobota od 08:00 do 12:00 hod. (lichý týden)",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#555555",
+      "isCollection": false
+    },
+    {
+      "id": "6d56e6620d0f",
+      "date": "2027-08-23",
+      "wasteTypeId": "4",
+      "wasteTypeName": "Provozní doba sběrného dvora",
+      "shortName": "Sběrný dvůr (Po, St)",
+      "description": "Pondělí od 10:00 do 12:00 a od 13:00 do 17:00 hod.\nStředa od 13:00 hod. do 17:00 hod.",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#333333",
+      "isCollection": false
+    },
+    {
+      "id": "3c92c544eb03",
+      "date": "2027-08-24",
+      "wasteTypeId": "7",
+      "wasteTypeName": "Svoz směsného komunálního odpadu - 14 denní interval svozu SKO",
+      "shortName": "Komunální odpad (14 dní)",
+      "description": "Svoz směsného komunálního odpadu - 14 denní interval svozu SKO",
+      "note": "",
+      "places": [
+        "Loštice"
+      ],
+      "color": "#00aeef",
+      "isCollection": true
+    },
+    {
+      "id": "fc19bf41d447",
+      "date": "2027-08-24",
+      "wasteTypeId": "12",
+      "wasteTypeName": "Svoz směsného komunálního odpadu - 28 denní interval svozu SKO",
+      "shortName": "Komunální odpad (28 dní)",
+      "description": "Svoz směsného komunálního odpadu - 28 denní interval svozu SKO",
+      "note": "",
+      "places": [
+        "Loštice",
+        "Žádlovice a Vlčice"
+      ],
+      "color": "#fdc68c",
+      "isCollection": true
+    },
+    {
+      "id": "4b1e72aff2f4",
+      "date": "2027-08-25",
+      "wasteTypeId": "10",
+      "wasteTypeName": "Svoz bioodpadu interval 14 dnů",
+      "shortName": "Bioodpad (14 dní)",
+      "description": "Svoz bioodpadu interval 14 dnů",
+      "note": "",
+      "places": [
+        "Loštice",
+        "Žádlovice a Vlčice"
+      ],
+      "color": "#ff0000",
+      "isCollection": true
+    },
+    {
+      "id": "d0807233a86f",
+      "date": "2027-08-25",
+      "wasteTypeId": "4",
+      "wasteTypeName": "Provozní doba sběrného dvora",
+      "shortName": "Sběrný dvůr (Po, St)",
+      "description": "Pondělí od 10:00 do 12:00 a od 13:00 do 17:00 hod.\nStředa od 13:00 hod. do 17:00 hod.",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#333333",
+      "isCollection": false
+    },
+    {
+      "id": "55d325cded7d",
+      "date": "2027-08-30",
+      "wasteTypeId": "4",
+      "wasteTypeName": "Provozní doba sběrného dvora",
+      "shortName": "Sběrný dvůr (Po, St)",
+      "description": "Pondělí od 10:00 do 12:00 a od 13:00 do 17:00 hod.\nStředa od 13:00 hod. do 17:00 hod.",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#333333",
+      "isCollection": false
+    },
+    {
+      "id": "928ad646f49f",
+      "date": "2027-09-01",
+      "wasteTypeId": "2",
+      "wasteTypeName": "Pytlový sběr plastů",
+      "shortName": "Plasty (pytlový sběr)",
+      "description": "Pytlový sběr plastů, plechových obalů a jedlého oleje (vždy první středu v měsíci)",
+      "note": "",
+      "places": [
+        "Loštice"
+      ],
+      "color": "#ffff00",
+      "isCollection": true
+    },
+    {
+      "id": "a20a1e20243b",
+      "date": "2027-09-01",
+      "wasteTypeId": "3",
+      "wasteTypeName": "Sběr potravinářských olejů",
+      "shortName": "Potravinářské oleje",
+      "description": "Potravinářské oleje je možno v uzavřené nádobě postavit k pytlovému sběru odpadů",
+      "note": "",
+      "places": [
+        "Loštice"
+      ],
+      "color": "#ed008c",
+      "isCollection": true
+    },
+    {
+      "id": "790815571277",
+      "date": "2027-09-01",
+      "wasteTypeId": "4",
+      "wasteTypeName": "Provozní doba sběrného dvora",
+      "shortName": "Sběrný dvůr (Po, St)",
+      "description": "Pondělí od 10:00 do 12:00 a od 13:00 do 17:00 hod.\nStředa od 13:00 hod. do 17:00 hod.",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#333333",
+      "isCollection": false
+    },
+    {
+      "id": "e08457e02c9f",
+      "date": "2027-09-04",
+      "wasteTypeId": "6",
+      "wasteTypeName": "Provozní doba sběrného dvora víkend",
+      "shortName": "Sběrný dvůr (Víkend)",
+      "description": "Sobota od 08:00 do 12:00 hod. (lichý týden)",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#555555",
+      "isCollection": false
+    },
+    {
+      "id": "44e36622fe99",
+      "date": "2027-09-06",
+      "wasteTypeId": "4",
+      "wasteTypeName": "Provozní doba sběrného dvora",
+      "shortName": "Sběrný dvůr (Po, St)",
+      "description": "Pondělí od 10:00 do 12:00 a od 13:00 do 17:00 hod.\nStředa od 13:00 hod. do 17:00 hod.",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#333333",
+      "isCollection": false
+    },
+    {
+      "id": "ce4ca1b985c5",
+      "date": "2027-09-07",
+      "wasteTypeId": "7",
+      "wasteTypeName": "Svoz směsného komunálního odpadu - 14 denní interval svozu SKO",
+      "shortName": "Komunální odpad (14 dní)",
+      "description": "Svoz směsného komunálního odpadu - 14 denní interval svozu SKO",
+      "note": "",
+      "places": [
+        "Loštice"
+      ],
+      "color": "#00aeef",
+      "isCollection": true
+    },
+    {
+      "id": "8e6afccf6074",
+      "date": "2027-09-08",
+      "wasteTypeId": "10",
+      "wasteTypeName": "Svoz bioodpadu interval 14 dnů",
+      "shortName": "Bioodpad (14 dní)",
+      "description": "Svoz bioodpadu interval 14 dnů",
+      "note": "",
+      "places": [
+        "Loštice",
+        "Žádlovice a Vlčice"
+      ],
+      "color": "#ff0000",
+      "isCollection": true
+    },
+    {
+      "id": "8f491513f921",
+      "date": "2027-09-08",
+      "wasteTypeId": "11",
+      "wasteTypeName": "Svoz bioodpadu interval 28 dnů",
+      "shortName": "Bioodpad (28 dní)",
+      "description": "Svoz bioodpadu interval 28 dnů",
+      "note": "",
+      "places": [
+        "Loštice",
+        "Žádlovice a Vlčice"
+      ],
+      "color": "#37b44a",
+      "isCollection": true
+    },
+    {
+      "id": "c616015a8fce",
+      "date": "2027-09-08",
+      "wasteTypeId": "4",
+      "wasteTypeName": "Provozní doba sběrného dvora",
+      "shortName": "Sběrný dvůr (Po, St)",
+      "description": "Pondělí od 10:00 do 12:00 a od 13:00 do 17:00 hod.\nStředa od 13:00 hod. do 17:00 hod.",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#333333",
+      "isCollection": false
+    },
+    {
+      "id": "dd3c4f9b607f",
+      "date": "2027-09-13",
+      "wasteTypeId": "4",
+      "wasteTypeName": "Provozní doba sběrného dvora",
+      "shortName": "Sběrný dvůr (Po, St)",
+      "description": "Pondělí od 10:00 do 12:00 a od 13:00 do 17:00 hod.\nStředa od 13:00 hod. do 17:00 hod.",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#333333",
+      "isCollection": false
+    },
+    {
+      "id": "946467ca3e75",
+      "date": "2027-09-15",
+      "wasteTypeId": "4",
+      "wasteTypeName": "Provozní doba sběrného dvora",
+      "shortName": "Sběrný dvůr (Po, St)",
+      "description": "Pondělí od 10:00 do 12:00 a od 13:00 do 17:00 hod.\nStředa od 13:00 hod. do 17:00 hod.",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#333333",
+      "isCollection": false
+    },
+    {
+      "id": "0c19700b31c2",
+      "date": "2027-09-18",
+      "wasteTypeId": "6",
+      "wasteTypeName": "Provozní doba sběrného dvora víkend",
+      "shortName": "Sběrný dvůr (Víkend)",
+      "description": "Sobota od 08:00 do 12:00 hod. (lichý týden)",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#555555",
+      "isCollection": false
+    },
+    {
+      "id": "deb225cf5042",
+      "date": "2027-09-20",
+      "wasteTypeId": "4",
+      "wasteTypeName": "Provozní doba sběrného dvora",
+      "shortName": "Sběrný dvůr (Po, St)",
+      "description": "Pondělí od 10:00 do 12:00 a od 13:00 do 17:00 hod.\nStředa od 13:00 hod. do 17:00 hod.",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#333333",
+      "isCollection": false
+    },
+    {
+      "id": "dce2ad1b9b63",
+      "date": "2027-09-21",
+      "wasteTypeId": "7",
+      "wasteTypeName": "Svoz směsného komunálního odpadu - 14 denní interval svozu SKO",
+      "shortName": "Komunální odpad (14 dní)",
+      "description": "Svoz směsného komunálního odpadu - 14 denní interval svozu SKO",
+      "note": "",
+      "places": [
+        "Loštice"
+      ],
+      "color": "#00aeef",
+      "isCollection": true
+    },
+    {
+      "id": "40b8df3899f9",
+      "date": "2027-09-21",
+      "wasteTypeId": "12",
+      "wasteTypeName": "Svoz směsného komunálního odpadu - 28 denní interval svozu SKO",
+      "shortName": "Komunální odpad (28 dní)",
+      "description": "Svoz směsného komunálního odpadu - 28 denní interval svozu SKO",
+      "note": "",
+      "places": [
+        "Loštice",
+        "Žádlovice a Vlčice"
+      ],
+      "color": "#fdc68c",
+      "isCollection": true
+    },
+    {
+      "id": "c1260149aa1d",
+      "date": "2027-09-22",
+      "wasteTypeId": "10",
+      "wasteTypeName": "Svoz bioodpadu interval 14 dnů",
+      "shortName": "Bioodpad (14 dní)",
+      "description": "Svoz bioodpadu interval 14 dnů",
+      "note": "",
+      "places": [
+        "Loštice",
+        "Žádlovice a Vlčice"
+      ],
+      "color": "#ff0000",
+      "isCollection": true
+    },
+    {
+      "id": "d4dc9d50c1d2",
+      "date": "2027-09-22",
+      "wasteTypeId": "4",
+      "wasteTypeName": "Provozní doba sběrného dvora",
+      "shortName": "Sběrný dvůr (Po, St)",
+      "description": "Pondělí od 10:00 do 12:00 a od 13:00 do 17:00 hod.\nStředa od 13:00 hod. do 17:00 hod.",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#333333",
+      "isCollection": false
+    },
+    {
+      "id": "f6c15a012b8e",
+      "date": "2027-09-27",
+      "wasteTypeId": "4",
+      "wasteTypeName": "Provozní doba sběrného dvora",
+      "shortName": "Sběrný dvůr (Po, St)",
+      "description": "Pondělí od 10:00 do 12:00 a od 13:00 do 17:00 hod.\nStředa od 13:00 hod. do 17:00 hod.",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#333333",
+      "isCollection": false
+    },
+    {
+      "id": "0da4bb215c52",
+      "date": "2027-09-29",
+      "wasteTypeId": "4",
+      "wasteTypeName": "Provozní doba sběrného dvora",
+      "shortName": "Sběrný dvůr (Po, St)",
+      "description": "Pondělí od 10:00 do 12:00 a od 13:00 do 17:00 hod.\nStředa od 13:00 hod. do 17:00 hod.",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#333333",
+      "isCollection": false
+    },
+    {
+      "id": "bc3c68f50cdc",
+      "date": "2027-10-02",
+      "wasteTypeId": "6",
+      "wasteTypeName": "Provozní doba sběrného dvora víkend",
+      "shortName": "Sběrný dvůr (Víkend)",
+      "description": "Sobota od 08:00 do 12:00 hod. (lichý týden)",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#555555",
+      "isCollection": false
+    },
+    {
+      "id": "9c35ca196bda",
+      "date": "2027-10-04",
+      "wasteTypeId": "4",
+      "wasteTypeName": "Provozní doba sběrného dvora",
+      "shortName": "Sběrný dvůr (Po, St)",
+      "description": "Pondělí od 10:00 do 12:00 a od 13:00 do 17:00 hod.\nStředa od 13:00 hod. do 17:00 hod.",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#333333",
+      "isCollection": false
+    },
+    {
+      "id": "806502135d47",
+      "date": "2027-10-05",
+      "wasteTypeId": "7",
+      "wasteTypeName": "Svoz směsného komunálního odpadu - 14 denní interval svozu SKO",
+      "shortName": "Komunální odpad (14 dní)",
+      "description": "Svoz směsného komunálního odpadu - 14 denní interval svozu SKO",
+      "note": "",
+      "places": [
+        "Loštice"
+      ],
+      "color": "#00aeef",
+      "isCollection": true
+    },
+    {
+      "id": "508bcfe7051b",
+      "date": "2027-10-06",
+      "wasteTypeId": "10",
+      "wasteTypeName": "Svoz bioodpadu interval 14 dnů",
+      "shortName": "Bioodpad (14 dní)",
+      "description": "Svoz bioodpadu interval 14 dnů",
+      "note": "",
+      "places": [
+        "Loštice",
+        "Žádlovice a Vlčice"
+      ],
+      "color": "#ff0000",
+      "isCollection": true
+    },
+    {
+      "id": "83ce28402e00",
+      "date": "2027-10-06",
+      "wasteTypeId": "11",
+      "wasteTypeName": "Svoz bioodpadu interval 28 dnů",
+      "shortName": "Bioodpad (28 dní)",
+      "description": "Svoz bioodpadu interval 28 dnů",
+      "note": "",
+      "places": [
+        "Loštice",
+        "Žádlovice a Vlčice"
+      ],
+      "color": "#37b44a",
+      "isCollection": true
+    },
+    {
+      "id": "3d8ff7e56e31",
+      "date": "2027-10-06",
+      "wasteTypeId": "2",
+      "wasteTypeName": "Pytlový sběr plastů",
+      "shortName": "Plasty (pytlový sběr)",
+      "description": "Pytlový sběr plastů, plechových obalů a jedlého oleje (vždy první středu v měsíci)",
+      "note": "",
+      "places": [
+        "Loštice"
+      ],
+      "color": "#ffff00",
+      "isCollection": true
+    },
+    {
+      "id": "8e2ebac56b35",
+      "date": "2027-10-06",
+      "wasteTypeId": "3",
+      "wasteTypeName": "Sběr potravinářských olejů",
+      "shortName": "Potravinářské oleje",
+      "description": "Potravinářské oleje je možno v uzavřené nádobě postavit k pytlovému sběru odpadů",
+      "note": "",
+      "places": [
+        "Loštice"
+      ],
+      "color": "#ed008c",
+      "isCollection": true
+    },
+    {
+      "id": "ed6bfd257c86",
+      "date": "2027-10-06",
+      "wasteTypeId": "4",
+      "wasteTypeName": "Provozní doba sběrného dvora",
+      "shortName": "Sběrný dvůr (Po, St)",
+      "description": "Pondělí od 10:00 do 12:00 a od 13:00 do 17:00 hod.\nStředa od 13:00 hod. do 17:00 hod.",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#333333",
+      "isCollection": false
+    },
+    {
+      "id": "c2add77ed55f",
+      "date": "2027-10-11",
+      "wasteTypeId": "4",
+      "wasteTypeName": "Provozní doba sběrného dvora",
+      "shortName": "Sběrný dvůr (Po, St)",
+      "description": "Pondělí od 10:00 do 12:00 a od 13:00 do 17:00 hod.\nStředa od 13:00 hod. do 17:00 hod.",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#333333",
+      "isCollection": false
+    },
+    {
+      "id": "c7f630d51a00",
+      "date": "2027-10-13",
+      "wasteTypeId": "4",
+      "wasteTypeName": "Provozní doba sběrného dvora",
+      "shortName": "Sběrný dvůr (Po, St)",
+      "description": "Pondělí od 10:00 do 12:00 a od 13:00 do 17:00 hod.\nStředa od 13:00 hod. do 17:00 hod.",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#333333",
+      "isCollection": false
+    },
+    {
+      "id": "9c3a4e7c1c31",
+      "date": "2027-10-16",
+      "wasteTypeId": "6",
+      "wasteTypeName": "Provozní doba sběrného dvora víkend",
+      "shortName": "Sběrný dvůr (Víkend)",
+      "description": "Sobota od 08:00 do 12:00 hod. (lichý týden)",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#555555",
+      "isCollection": false
+    },
+    {
+      "id": "6ce1a4be6629",
+      "date": "2027-10-18",
+      "wasteTypeId": "4",
+      "wasteTypeName": "Provozní doba sběrného dvora",
+      "shortName": "Sběrný dvůr (Po, St)",
+      "description": "Pondělí od 10:00 do 12:00 a od 13:00 do 17:00 hod.\nStředa od 13:00 hod. do 17:00 hod.",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#333333",
+      "isCollection": false
+    },
+    {
+      "id": "7feb3888a747",
+      "date": "2027-10-19",
+      "wasteTypeId": "7",
+      "wasteTypeName": "Svoz směsného komunálního odpadu - 14 denní interval svozu SKO",
+      "shortName": "Komunální odpad (14 dní)",
+      "description": "Svoz směsného komunálního odpadu - 14 denní interval svozu SKO",
+      "note": "",
+      "places": [
+        "Loštice"
+      ],
+      "color": "#00aeef",
+      "isCollection": true
+    },
+    {
+      "id": "27be52feb624",
+      "date": "2027-10-19",
+      "wasteTypeId": "12",
+      "wasteTypeName": "Svoz směsného komunálního odpadu - 28 denní interval svozu SKO",
+      "shortName": "Komunální odpad (28 dní)",
+      "description": "Svoz směsného komunálního odpadu - 28 denní interval svozu SKO",
+      "note": "",
+      "places": [
+        "Loštice",
+        "Žádlovice a Vlčice"
+      ],
+      "color": "#fdc68c",
+      "isCollection": true
+    },
+    {
+      "id": "a57f5098be02",
+      "date": "2027-10-20",
+      "wasteTypeId": "10",
+      "wasteTypeName": "Svoz bioodpadu interval 14 dnů",
+      "shortName": "Bioodpad (14 dní)",
+      "description": "Svoz bioodpadu interval 14 dnů",
+      "note": "",
+      "places": [
+        "Loštice",
+        "Žádlovice a Vlčice"
+      ],
+      "color": "#ff0000",
+      "isCollection": true
+    },
+    {
+      "id": "854bd90ebdc6",
+      "date": "2027-10-20",
+      "wasteTypeId": "4",
+      "wasteTypeName": "Provozní doba sběrného dvora",
+      "shortName": "Sběrný dvůr (Po, St)",
+      "description": "Pondělí od 10:00 do 12:00 a od 13:00 do 17:00 hod.\nStředa od 13:00 hod. do 17:00 hod.",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#333333",
+      "isCollection": false
+    },
+    {
+      "id": "fb6b0f708ab7",
+      "date": "2027-10-25",
+      "wasteTypeId": "4",
+      "wasteTypeName": "Provozní doba sběrného dvora",
+      "shortName": "Sběrný dvůr (Po, St)",
+      "description": "Pondělí od 10:00 do 12:00 a od 13:00 do 17:00 hod.\nStředa od 13:00 hod. do 17:00 hod.",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#333333",
+      "isCollection": false
+    },
+    {
+      "id": "314c30ddf6f5",
+      "date": "2027-10-27",
+      "wasteTypeId": "4",
+      "wasteTypeName": "Provozní doba sběrného dvora",
+      "shortName": "Sběrný dvůr (Po, St)",
+      "description": "Pondělí od 10:00 do 12:00 a od 13:00 do 17:00 hod.\nStředa od 13:00 hod. do 17:00 hod.",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#333333",
+      "isCollection": false
+    },
+    {
+      "id": "e74735d93486",
+      "date": "2027-10-30",
+      "wasteTypeId": "6",
+      "wasteTypeName": "Provozní doba sběrného dvora víkend",
+      "shortName": "Sběrný dvůr (Víkend)",
+      "description": "Sobota od 08:00 do 12:00 hod. (lichý týden)",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#555555",
+      "isCollection": false
+    },
+    {
+      "id": "ada04b247c6f",
+      "date": "2027-11-01",
+      "wasteTypeId": "4",
+      "wasteTypeName": "Provozní doba sběrného dvora",
+      "shortName": "Sběrný dvůr (Po, St)",
+      "description": "Pondělí od 10:00 do 12:00 a od 13:00 do 17:00 hod.\nStředa od 13:00 hod. do 17:00 hod.",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#333333",
+      "isCollection": false
+    },
+    {
+      "id": "d9c35d923dad",
+      "date": "2027-11-02",
+      "wasteTypeId": "7",
+      "wasteTypeName": "Svoz směsného komunálního odpadu - 14 denní interval svozu SKO",
+      "shortName": "Komunální odpad (14 dní)",
+      "description": "Svoz směsného komunálního odpadu - 14 denní interval svozu SKO",
+      "note": "",
+      "places": [
+        "Loštice"
+      ],
+      "color": "#00aeef",
+      "isCollection": true
+    },
+    {
+      "id": "129bf3502007",
+      "date": "2027-11-03",
+      "wasteTypeId": "10",
+      "wasteTypeName": "Svoz bioodpadu interval 14 dnů",
+      "shortName": "Bioodpad (14 dní)",
+      "description": "Svoz bioodpadu interval 14 dnů",
+      "note": "",
+      "places": [
+        "Loštice",
+        "Žádlovice a Vlčice"
+      ],
+      "color": "#ff0000",
+      "isCollection": true
+    },
+    {
+      "id": "ed8ce06dcaab",
+      "date": "2027-11-03",
+      "wasteTypeId": "11",
+      "wasteTypeName": "Svoz bioodpadu interval 28 dnů",
+      "shortName": "Bioodpad (28 dní)",
+      "description": "Svoz bioodpadu interval 28 dnů",
+      "note": "",
+      "places": [
+        "Loštice",
+        "Žádlovice a Vlčice"
+      ],
+      "color": "#37b44a",
+      "isCollection": true
+    },
+    {
+      "id": "1a8be421b5d6",
+      "date": "2027-11-03",
+      "wasteTypeId": "2",
+      "wasteTypeName": "Pytlový sběr plastů",
+      "shortName": "Plasty (pytlový sběr)",
+      "description": "Pytlový sběr plastů, plechových obalů a jedlého oleje (vždy první středu v měsíci)",
+      "note": "",
+      "places": [
+        "Loštice"
+      ],
+      "color": "#ffff00",
+      "isCollection": true
+    },
+    {
+      "id": "cff7871abcb8",
+      "date": "2027-11-03",
+      "wasteTypeId": "3",
+      "wasteTypeName": "Sběr potravinářských olejů",
+      "shortName": "Potravinářské oleje",
+      "description": "Potravinářské oleje je možno v uzavřené nádobě postavit k pytlovému sběru odpadů",
+      "note": "",
+      "places": [
+        "Loštice"
+      ],
+      "color": "#ed008c",
+      "isCollection": true
+    },
+    {
+      "id": "5f0529ffbdc8",
+      "date": "2027-11-03",
+      "wasteTypeId": "4",
+      "wasteTypeName": "Provozní doba sběrného dvora",
+      "shortName": "Sběrný dvůr (Po, St)",
+      "description": "Pondělí od 10:00 do 12:00 a od 13:00 do 17:00 hod.\nStředa od 13:00 hod. do 17:00 hod.",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#333333",
+      "isCollection": false
+    },
+    {
+      "id": "12f8b776b188",
+      "date": "2027-11-08",
+      "wasteTypeId": "4",
+      "wasteTypeName": "Provozní doba sběrného dvora",
+      "shortName": "Sběrný dvůr (Po, St)",
+      "description": "Pondělí od 10:00 do 12:00 a od 13:00 do 17:00 hod.\nStředa od 13:00 hod. do 17:00 hod.",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#333333",
+      "isCollection": false
+    },
+    {
+      "id": "c9892244705e",
+      "date": "2027-11-10",
+      "wasteTypeId": "4",
+      "wasteTypeName": "Provozní doba sběrného dvora",
+      "shortName": "Sběrný dvůr (Po, St)",
+      "description": "Pondělí od 10:00 do 12:00 a od 13:00 do 17:00 hod.\nStředa od 13:00 hod. do 17:00 hod.",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#333333",
+      "isCollection": false
+    },
+    {
+      "id": "128cf407f8b7",
+      "date": "2027-11-13",
+      "wasteTypeId": "6",
+      "wasteTypeName": "Provozní doba sběrného dvora víkend",
+      "shortName": "Sběrný dvůr (Víkend)",
+      "description": "Sobota od 08:00 do 12:00 hod. (lichý týden)",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#555555",
+      "isCollection": false
+    },
+    {
+      "id": "2608c3583b35",
+      "date": "2027-11-15",
+      "wasteTypeId": "4",
+      "wasteTypeName": "Provozní doba sběrného dvora",
+      "shortName": "Sběrný dvůr (Po, St)",
+      "description": "Pondělí od 10:00 do 12:00 a od 13:00 do 17:00 hod.\nStředa od 13:00 hod. do 17:00 hod.",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#333333",
+      "isCollection": false
+    },
+    {
+      "id": "049b9aab3a44",
+      "date": "2027-11-16",
+      "wasteTypeId": "7",
+      "wasteTypeName": "Svoz směsného komunálního odpadu - 14 denní interval svozu SKO",
+      "shortName": "Komunální odpad (14 dní)",
+      "description": "Svoz směsného komunálního odpadu - 14 denní interval svozu SKO",
+      "note": "",
+      "places": [
+        "Loštice"
+      ],
+      "color": "#00aeef",
+      "isCollection": true
+    },
+    {
+      "id": "e563f926ec39",
+      "date": "2027-11-16",
+      "wasteTypeId": "12",
+      "wasteTypeName": "Svoz směsného komunálního odpadu - 28 denní interval svozu SKO",
+      "shortName": "Komunální odpad (28 dní)",
+      "description": "Svoz směsného komunálního odpadu - 28 denní interval svozu SKO",
+      "note": "",
+      "places": [
+        "Loštice",
+        "Žádlovice a Vlčice"
+      ],
+      "color": "#fdc68c",
+      "isCollection": true
+    },
+    {
+      "id": "4ad04149753a",
+      "date": "2027-11-22",
+      "wasteTypeId": "4",
+      "wasteTypeName": "Provozní doba sběrného dvora",
+      "shortName": "Sběrný dvůr (Po, St)",
+      "description": "Pondělí od 10:00 do 12:00 a od 13:00 do 17:00 hod.\nStředa od 13:00 hod. do 17:00 hod.",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#333333",
+      "isCollection": false
+    },
+    {
+      "id": "ad85c9cd5cef",
+      "date": "2027-11-24",
+      "wasteTypeId": "4",
+      "wasteTypeName": "Provozní doba sběrného dvora",
+      "shortName": "Sběrný dvůr (Po, St)",
+      "description": "Pondělí od 10:00 do 12:00 a od 13:00 do 17:00 hod.\nStředa od 13:00 hod. do 17:00 hod.",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#333333",
+      "isCollection": false
+    },
+    {
+      "id": "773fd70a6b4f",
+      "date": "2027-11-27",
+      "wasteTypeId": "6",
+      "wasteTypeName": "Provozní doba sběrného dvora víkend",
+      "shortName": "Sběrný dvůr (Víkend)",
+      "description": "Sobota od 08:00 do 12:00 hod. (lichý týden)",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#555555",
+      "isCollection": false
+    },
+    {
+      "id": "a992eeb445dc",
+      "date": "2027-11-29",
+      "wasteTypeId": "4",
+      "wasteTypeName": "Provozní doba sběrného dvora",
+      "shortName": "Sběrný dvůr (Po, St)",
+      "description": "Pondělí od 10:00 do 12:00 a od 13:00 do 17:00 hod.\nStředa od 13:00 hod. do 17:00 hod.",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#333333",
+      "isCollection": false
+    },
+    {
+      "id": "b32135777470",
+      "date": "2027-11-30",
+      "wasteTypeId": "7",
+      "wasteTypeName": "Svoz směsného komunálního odpadu - 14 denní interval svozu SKO",
+      "shortName": "Komunální odpad (14 dní)",
+      "description": "Svoz směsného komunálního odpadu - 14 denní interval svozu SKO",
+      "note": "",
+      "places": [
+        "Loštice"
+      ],
+      "color": "#00aeef",
+      "isCollection": true
+    },
+    {
+      "id": "5b0e576378cd",
+      "date": "2027-12-01",
+      "wasteTypeId": "10",
+      "wasteTypeName": "Svoz bioodpadu interval 14 dnů",
+      "shortName": "Bioodpad (14 dní)",
+      "description": "Svoz bioodpadu interval 14 dnů",
+      "note": "",
+      "places": [
+        "Loštice",
+        "Žádlovice a Vlčice"
+      ],
+      "color": "#ff0000",
+      "isCollection": true
+    },
+    {
+      "id": "91cb4aaa082d",
+      "date": "2027-12-01",
+      "wasteTypeId": "11",
+      "wasteTypeName": "Svoz bioodpadu interval 28 dnů",
+      "shortName": "Bioodpad (28 dní)",
+      "description": "Svoz bioodpadu interval 28 dnů",
+      "note": "",
+      "places": [
+        "Loštice",
+        "Žádlovice a Vlčice"
+      ],
+      "color": "#37b44a",
+      "isCollection": true
+    },
+    {
+      "id": "aa83dcc2b913",
+      "date": "2027-12-01",
+      "wasteTypeId": "2",
+      "wasteTypeName": "Pytlový sběr plastů",
+      "shortName": "Plasty (pytlový sběr)",
+      "description": "Pytlový sběr plastů, plechových obalů a jedlého oleje (vždy první středu v měsíci)",
+      "note": "",
+      "places": [
+        "Loštice"
+      ],
+      "color": "#ffff00",
+      "isCollection": true
+    },
+    {
+      "id": "d01a564f6f50",
+      "date": "2027-12-01",
+      "wasteTypeId": "3",
+      "wasteTypeName": "Sběr potravinářských olejů",
+      "shortName": "Potravinářské oleje",
+      "description": "Potravinářské oleje je možno v uzavřené nádobě postavit k pytlovému sběru odpadů",
+      "note": "",
+      "places": [
+        "Loštice"
+      ],
+      "color": "#ed008c",
+      "isCollection": true
+    },
+    {
+      "id": "2ab25bc16c1c",
+      "date": "2027-12-01",
+      "wasteTypeId": "4",
+      "wasteTypeName": "Provozní doba sběrného dvora",
+      "shortName": "Sběrný dvůr (Po, St)",
+      "description": "Pondělí od 10:00 do 12:00 a od 13:00 do 17:00 hod.\nStředa od 13:00 hod. do 17:00 hod.",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#333333",
+      "isCollection": false
+    },
+    {
+      "id": "7a8d7cf9fa61",
+      "date": "2027-12-06",
+      "wasteTypeId": "4",
+      "wasteTypeName": "Provozní doba sběrného dvora",
+      "shortName": "Sběrný dvůr (Po, St)",
+      "description": "Pondělí od 10:00 do 12:00 a od 13:00 do 17:00 hod.\nStředa od 13:00 hod. do 17:00 hod.",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#333333",
+      "isCollection": false
+    },
+    {
+      "id": "777a0573e28e",
+      "date": "2027-12-08",
+      "wasteTypeId": "4",
+      "wasteTypeName": "Provozní doba sběrného dvora",
+      "shortName": "Sběrný dvůr (Po, St)",
+      "description": "Pondělí od 10:00 do 12:00 a od 13:00 do 17:00 hod.\nStředa od 13:00 hod. do 17:00 hod.",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#333333",
+      "isCollection": false
+    },
+    {
+      "id": "f8d86330c37c",
+      "date": "2027-12-11",
+      "wasteTypeId": "6",
+      "wasteTypeName": "Provozní doba sběrného dvora víkend",
+      "shortName": "Sběrný dvůr (Víkend)",
+      "description": "Sobota od 08:00 do 12:00 hod. (lichý týden)",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#555555",
+      "isCollection": false
+    },
+    {
+      "id": "354b11308224",
+      "date": "2027-12-13",
+      "wasteTypeId": "4",
+      "wasteTypeName": "Provozní doba sběrného dvora",
+      "shortName": "Sběrný dvůr (Po, St)",
+      "description": "Pondělí od 10:00 do 12:00 a od 13:00 do 17:00 hod.\nStředa od 13:00 hod. do 17:00 hod.",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#333333",
+      "isCollection": false
+    },
+    {
+      "id": "9dcf224d5978",
+      "date": "2027-12-14",
+      "wasteTypeId": "7",
+      "wasteTypeName": "Svoz směsného komunálního odpadu - 14 denní interval svozu SKO",
+      "shortName": "Komunální odpad (14 dní)",
+      "description": "Svoz směsného komunálního odpadu - 14 denní interval svozu SKO",
+      "note": "",
+      "places": [
+        "Loštice"
+      ],
+      "color": "#00aeef",
+      "isCollection": true
+    },
+    {
+      "id": "6c28f7af61b4",
+      "date": "2027-12-14",
+      "wasteTypeId": "12",
+      "wasteTypeName": "Svoz směsného komunálního odpadu - 28 denní interval svozu SKO",
+      "shortName": "Komunální odpad (28 dní)",
+      "description": "Svoz směsného komunálního odpadu - 28 denní interval svozu SKO",
+      "note": "",
+      "places": [
+        "Loštice",
+        "Žádlovice a Vlčice"
+      ],
+      "color": "#fdc68c",
+      "isCollection": true
+    },
+    {
+      "id": "6afbbe00e8bc",
+      "date": "2027-12-15",
+      "wasteTypeId": "4",
+      "wasteTypeName": "Provozní doba sběrného dvora",
+      "shortName": "Sběrný dvůr (Po, St)",
+      "description": "Pondělí od 10:00 do 12:00 a od 13:00 do 17:00 hod.\nStředa od 13:00 hod. do 17:00 hod.",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#333333",
+      "isCollection": false
+    },
+    {
+      "id": "b9d166299208",
+      "date": "2027-12-20",
+      "wasteTypeId": "4",
+      "wasteTypeName": "Provozní doba sběrného dvora",
+      "shortName": "Sběrný dvůr (Po, St)",
+      "description": "Pondělí od 10:00 do 12:00 a od 13:00 do 17:00 hod.\nStředa od 13:00 hod. do 17:00 hod.",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#333333",
+      "isCollection": false
+    },
+    {
+      "id": "0cb6526b8b6f",
+      "date": "2027-12-22",
+      "wasteTypeId": "4",
+      "wasteTypeName": "Provozní doba sběrného dvora",
+      "shortName": "Sběrný dvůr (Po, St)",
+      "description": "Pondělí od 10:00 do 12:00 a od 13:00 do 17:00 hod.\nStředa od 13:00 hod. do 17:00 hod.",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#333333",
+      "isCollection": false
+    },
+    {
+      "id": "b52d1ce36c26",
+      "date": "2027-12-27",
+      "wasteTypeId": "4",
+      "wasteTypeName": "Provozní doba sběrného dvora",
+      "shortName": "Sběrný dvůr (Po, St)",
+      "description": "Pondělí od 10:00 do 12:00 a od 13:00 do 17:00 hod.\nStředa od 13:00 hod. do 17:00 hod.",
+      "note": "",
+      "places": [
+        "ulice Moravičanská"
+      ],
+      "color": "#333333",
+      "isCollection": false
+    },
+    {
+      "id": "db435d0ed7f0",
+      "date": "2027-12-28",
+      "wasteTypeId": "7",
+      "wasteTypeName": "Svoz směsného komunálního odpadu - 14 denní interval svozu SKO",
+      "shortName": "Komunální odpad (14 dní)",
+      "description": "Svoz směsného komunálního odpadu - 14 denní interval svozu SKO",
+      "note": "",
+      "places": [
+        "Loštice"
+      ],
+      "color": "#00aeef",
+      "isCollection": true
+    },
+    {
+      "id": "d2b909e6ed9e",
+      "date": "2027-12-29",
+      "wasteTypeId": "4",
+      "wasteTypeName": "Provozní doba sběrného dvora",
+      "shortName": "Sběrný dvůr (Po, St)",
+      "description": "Pondělí od 10:00 do 12:00 a od 13:00 do 17:00 hod.\nStředa od 13:00 hod. do 17:00 hod.",
+      "note": "",
       "places": [
         "ulice Moravičanská"
       ],

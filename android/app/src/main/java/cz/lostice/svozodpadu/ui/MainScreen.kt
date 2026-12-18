@@ -112,9 +112,12 @@ fun MainScreen(
     }
 
     LaunchedEffect(Unit) {
-        calendarData = repository.loadCalendarData(forceNetwork = false)
+        val localData = repository.loadCalendarData(forceNetwork = false)
+        calendarData = localData
         isLoading = false
-        refreshData(forceOnline = true)
+        if (repository.shouldRefreshOnStartup(localData)) {
+            refreshData(forceOnline = true)
+        }
     }
 
     val filteredEvents = remember(calendarData.events, selectedWasteIds, selectedPlaces, hideYardInList) {

@@ -142,6 +142,157 @@ DEFAULT_PLACES = [
 ]
 
 
+# Oficiální celoroční harmonogram města Loštice pro rok 2027
+# Zdroj: https://www.mu-lostice.cz/obcan/komunalni-odpad/kalendar-svozu-odpadu-na-rok-2027-zkracena-verze-pro-tisk-3516cs.html (Kalendář odpady_2027.pdf)
+OFFICIAL_2027_PDF_EVENTS = [
+    {
+        "wasteTypeId": "7",
+        "wasteTypeName": "Svoz směsného komunálního odpadu - 14 denní interval svozu SKO",
+        "shortName": "Komunální odpad (14 dní)",
+        "description": "Svoz směsného komunálního odpadu - 14 denní interval svozu SKO",
+        "places": ["Loštice"],
+        "color": "#00aeef",
+        "isCollection": True,
+        "dates": [
+            "2027-01-12", "2027-01-26", "2027-02-09", "2027-02-23",
+            "2027-03-09", "2027-03-23", "2027-04-06", "2027-04-20",
+            "2027-05-04", "2027-05-18", "2027-06-01", "2027-06-15",
+            "2027-06-29", "2027-07-13", "2027-07-27", "2027-08-10",
+            "2027-08-24", "2027-09-07", "2027-09-21", "2027-10-05",
+            "2027-10-19", "2027-11-02", "2027-11-16", "2027-11-30",
+            "2027-12-14", "2027-12-28",
+        ],
+    },
+    {
+        "wasteTypeId": "12",
+        "wasteTypeName": "Svoz směsného komunálního odpadu - 28 denní interval svozu SKO",
+        "shortName": "Komunální odpad (28 dní)",
+        "description": "Svoz směsného komunálního odpadu - 28 denní interval svozu SKO",
+        "places": ["Loštice", "Žádlovice a Vlčice"],
+        "color": "#fdc68c",
+        "isCollection": True,
+        "dates": [
+            "2027-01-12", "2027-02-09", "2027-03-09", "2027-04-06",
+            "2027-05-04", "2027-06-01", "2027-06-29", "2027-07-27",
+            "2027-08-24", "2027-09-21", "2027-10-19", "2027-11-16",
+            "2027-12-14",
+        ],
+    },
+    {
+        "wasteTypeId": "2",
+        "wasteTypeName": "Pytlový sběr plastů",
+        "shortName": "Plasty (pytlový sběr)",
+        "description": "Pytlový sběr plastů, plechových obalů a jedlého oleje (vždy první středu v měsíci)",
+        "places": ["Loštice"],
+        "color": "#ffff00",
+        "isCollection": True,
+        "dates": [
+            "2027-01-06", "2027-02-03", "2027-03-03", "2027-04-07",
+            "2027-05-05", "2027-06-02", "2027-07-07", "2027-08-04",
+            "2027-09-01", "2027-10-06", "2027-11-03", "2027-12-01",
+        ],
+    },
+    {
+        "wasteTypeId": "3",
+        "wasteTypeName": "Sběr potravinářských olejů",
+        "shortName": "Potravinářské oleje",
+        "description": "Potravinářské oleje je možno v uzavřené nádobě postavit k pytlovému sběru odpadů",
+        "places": ["Loštice"],
+        "color": "#ed008c",
+        "isCollection": True,
+        "dates": [
+            "2027-01-06", "2027-02-03", "2027-03-03", "2027-04-07",
+            "2027-05-05", "2027-06-02", "2027-07-07", "2027-08-04",
+            "2027-09-01", "2027-10-06", "2027-11-03", "2027-12-01",
+        ],
+    },
+    {
+        "wasteTypeId": "10",
+        "wasteTypeName": "Svoz bioodpadu interval 14 dnů",
+        "shortName": "Bioodpad (14 dní)",
+        "description": "Svoz bioodpadu interval 14 dnů",
+        "places": ["Loštice", "Žádlovice a Vlčice"],
+        "color": "#ff0000",
+        "isCollection": True,
+        "dates": [
+            "2027-01-27", "2027-02-24", "2027-03-24", "2027-04-07",
+            "2027-04-21", "2027-05-05", "2027-05-19", "2027-06-02",
+            "2027-06-16", "2027-06-30", "2027-07-14", "2027-07-28",
+            "2027-08-11", "2027-08-25", "2027-09-08", "2027-09-22",
+            "2027-10-06", "2027-10-20", "2027-11-03", "2027-12-01",
+        ],
+    },
+    {
+        "wasteTypeId": "11",
+        "wasteTypeName": "Svoz bioodpadu interval 28 dnů",
+        "shortName": "Bioodpad (28 dní)",
+        "description": "Svoz bioodpadu interval 28 dnů",
+        "places": ["Loštice", "Žádlovice a Vlčice"],
+        "color": "#37b44a",
+        "isCollection": True,
+        "dates": [
+            "2027-01-27", "2027-02-24", "2027-03-24", "2027-04-21",
+            "2027-05-19", "2027-06-16", "2027-07-14", "2027-08-11",
+            "2027-09-08", "2027-10-06", "2027-11-03", "2027-12-01",
+        ],
+    },
+    {
+        "wasteTypeId": "4",
+        "wasteTypeName": "Provozní doba sběrného dvora",
+        "shortName": "Sběrný dvůr (Po, St)",
+        "description": "Pondělí od 10:00 do 12:00 a od 13:00 do 17:00 hod.\nStředa od 13:00 hod. do 17:00 hod.",
+        "places": ["ulice Moravičanská"],
+        "color": "#333333",
+        "isCollection": False,
+        "dates": [
+            "2027-01-04", "2027-01-06", "2027-01-11", "2027-01-13",
+            "2027-01-18", "2027-01-20", "2027-01-25", "2027-01-27",
+            "2027-02-01", "2027-02-03", "2027-02-08", "2027-02-10",
+            "2027-02-15", "2027-02-17", "2027-02-22", "2027-02-24",
+            "2027-03-01", "2027-03-03", "2027-03-08", "2027-03-10",
+            "2027-03-15", "2027-03-17", "2027-03-22", "2027-03-24",
+            "2027-03-31", "2027-04-05", "2027-04-07", "2027-04-12",
+            "2027-04-14", "2027-04-19", "2027-04-21", "2027-04-26",
+            "2027-04-28", "2027-05-03", "2027-05-05", "2027-05-10",
+            "2027-05-12", "2027-05-17", "2027-05-19", "2027-05-24",
+            "2027-05-26", "2027-05-31", "2027-06-02", "2027-06-07",
+            "2027-06-09", "2027-06-14", "2027-06-16", "2027-06-21",
+            "2027-06-23", "2027-06-28", "2027-06-30", "2027-07-07",
+            "2027-07-12", "2027-07-14", "2027-07-19", "2027-07-21",
+            "2027-07-26", "2027-07-28", "2027-08-02", "2027-08-04",
+            "2027-08-09", "2027-08-11", "2027-08-16", "2027-08-18",
+            "2027-08-23", "2027-08-25", "2027-08-30", "2027-09-01",
+            "2027-09-06", "2027-09-08", "2027-09-13", "2027-09-15",
+            "2027-09-20", "2027-09-22", "2027-09-27", "2027-09-29",
+            "2027-10-04", "2027-10-06", "2027-10-11", "2027-10-13",
+            "2027-10-18", "2027-10-20", "2027-10-25", "2027-10-27",
+            "2027-11-01", "2027-11-03", "2027-11-08", "2027-11-10",
+            "2027-11-15", "2027-11-22", "2027-11-24", "2027-11-29",
+            "2027-12-01", "2027-12-06", "2027-12-08", "2027-12-13",
+            "2027-12-15", "2027-12-20", "2027-12-22", "2027-12-27",
+            "2027-12-29",
+        ],
+    },
+    {
+        "wasteTypeId": "6",
+        "wasteTypeName": "Provozní doba sběrného dvora víkend",
+        "shortName": "Sběrný dvůr (Víkend)",
+        "description": "Sobota od 08:00 do 12:00 hod. (lichý týden)",
+        "places": ["ulice Moravičanská"],
+        "color": "#555555",
+        "isCollection": False,
+        "dates": [
+            "2027-01-09", "2027-01-23", "2027-02-06", "2027-02-20",
+            "2027-03-06", "2027-03-20", "2027-04-03", "2027-04-17",
+            "2027-05-15", "2027-05-29", "2027-06-12", "2027-06-26",
+            "2027-07-10", "2027-07-24", "2027-08-07", "2027-08-21",
+            "2027-09-04", "2027-09-18", "2027-10-02", "2027-10-16",
+            "2027-10-30", "2027-11-13", "2027-11-27", "2027-12-11",
+        ],
+    },
+]
+
+
 def fetch_html(url: str) -> str:
     req = urllib.request.Request(
         url,
@@ -326,7 +477,7 @@ def parse_month_events(page_html: str, waste_lookup: Dict[str, Dict[str, Any]]) 
     return events
 
 
-def export_ics(events: List[Dict[str, Any]], filepath: str):
+def export_ics(events: List[Dict[str, Any]], filepath: str, updated_at_iso: str):
     lines = [
         "BEGIN:VCALENDAR",
         "VERSION:2.0",
@@ -336,7 +487,11 @@ def export_ics(events: List[Dict[str, Any]], filepath: str):
         "X-WR-CALNAME:Svoz odpadu Loštice",
         "X-WR-TIMEZONE:Europe/Prague",
     ]
-    now_stamp = datetime.datetime.now(datetime.timezone.utc).strftime("%Y%m%dT%H%M%SZ")
+    try:
+        dt_updated = datetime.datetime.fromisoformat(updated_at_iso.replace("Z", "+00:00"))
+        now_stamp = dt_updated.astimezone(datetime.timezone.utc).strftime("%Y%m%dT%H%M%SZ")
+    except Exception:
+        now_stamp = datetime.datetime.now(datetime.timezone.utc).strftime("%Y%m%dT%H%M%SZ")
     for ev in events:
         if not ev.get("isCollection", True):
             continue
@@ -363,6 +518,40 @@ def export_ics(events: List[Dict[str, Any]], filepath: str):
     lines.append("END:VCALENDAR")
     with open(filepath, "w", encoding="utf-8", newline="\r\n") as f:
         f.write("\r\n".join(lines) + "\r\n")
+
+
+def fill_missing_2027_months_from_pdf(
+    all_events_by_key: Dict[str, Dict[str, Any]]
+) -> int:
+    """Doplní měsíce roku 2027 bez živých dat z oficiálního PDF harmonogramu města Loštice."""
+    months_with_live_data = {
+        ev["date"][:7]
+        for ev in all_events_by_key.values()
+        if ev["date"].startswith("2027-")
+    }
+    added = 0
+    for template in OFFICIAL_2027_PDF_EVENTS:
+        for date_iso in template["dates"]:
+            if date_iso[:7] in months_with_live_data:
+                continue
+            dedup_key = f"{date_iso}|{template['wasteTypeName']}"
+            if dedup_key in all_events_by_key:
+                continue
+            event_id = hashlib.md5(dedup_key.encode("utf-8")).hexdigest()[:12]
+            all_events_by_key[dedup_key] = {
+                "id": event_id,
+                "date": date_iso,
+                "wasteTypeId": template["wasteTypeId"],
+                "wasteTypeName": template["wasteTypeName"],
+                "shortName": template["shortName"],
+                "description": template["description"],
+                "note": "",
+                "places": list(template["places"]),
+                "color": template["color"],
+                "isCollection": template["isCollection"],
+            }
+            added += 1
+    return added
 
 
 def main():
@@ -397,21 +586,42 @@ def main():
             except Exception as e:
                 print(f"    [!] Chyba při stahování {month:02d}/{year}: {e}")
 
+    if 2027 in years_to_scrape:
+        added_2027 = fill_missing_2027_months_from_pdf(all_events_by_key)
+        if added_2027:
+            print(f"[*] Doplněno {added_2027} událostí pro rok 2027 z oficiálního PDF harmonogramu.")
+
     sorted_events = sorted(
         all_events_by_key.values(),
         key=lambda x: (x["date"], not x["isCollection"], x["shortName"]),
     )
 
+    json_path = os.path.join(DATA_DIR, "calendar.json")
+    updated_at = datetime.datetime.now(datetime.timezone.utc).isoformat()
+    if os.path.exists(json_path):
+        try:
+            with open(json_path, "r", encoding="utf-8") as f:
+                existing = json.load(f)
+            if (
+                existing.get("wasteTypes") == waste_types
+                and existing.get("places") == places
+                and existing.get("events") == sorted_events
+                and existing.get("updatedAt")
+            ):
+                updated_at = existing["updatedAt"]
+                print("[*] Data jsou beze změny, ponechávám původní updatedAt.")
+        except Exception:
+            pass
+
     payload = {
         "municipality": "Město Loštice",
         "sourceUrl": BASE_URL,
-        "updatedAt": datetime.datetime.now(datetime.timezone.utc).isoformat(),
+        "updatedAt": updated_at,
         "wasteTypes": waste_types,
         "places": places,
         "events": sorted_events,
     }
 
-    json_path = os.path.join(DATA_DIR, "calendar.json")
     with open(json_path, "w", encoding="utf-8") as f:
         json.dump(payload, f, ensure_ascii=False, indent=2)
 
@@ -432,7 +642,7 @@ def main():
             )
 
     ics_path = os.path.join(DATA_DIR, "calendar.ics")
-    export_ics(sorted_events, ics_path)
+    export_ics(sorted_events, ics_path, updated_at)
 
     print(f"[+] Hotovo! Uloženo {len(sorted_events)} událostí do {json_path}")
 
